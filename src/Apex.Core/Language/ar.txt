@@ -1,0 +1,1818 @@
+# English, a tab, Arabic. {0}, {1} are changing parts and may move; \n is a line break. Lines without a tab are comments.
+Before APEX changes	قبل تغييرات APEX
+Created a system restore point	تم إنشاء نقطة استعادة للنظام
+No restore point: {0} APEX still saved the original values.	لم تُنشأ نقطة استعادة: {0} حفظ APEX القيم الأصلية رغم ذلك.
+Rule applied to {0}: {1}	طُبقت القاعدة على {0}: {1}
+Rule for {0}: {1}	قاعدة {0}: {1}
+and {0} more	و{0} غيرها
+New games set up: {0}	تم إعداد ألعاب جديدة: {0}
+Memory is almost full: {0} MB available	الذاكرة شبه ممتلئة: المتاح {0} MB
+Memory is almost full: {0} MB available.	الذاكرة شبه ممتلئة: المتاح {0} MB.
+Cleared standby list ({0} MB) under memory pressure	تم تفريغ قائمة الاستعداد ({0} MB) بسبب ضغط الذاكرة
+Reading hardware and settings...	جارٍ قراءة العتاد والإعدادات...
+APEX could not start: {0}	تعذر تشغيل APEX: {0}
+Live readings from this PC	قراءات مباشرة من هذا الجهاز
+Quick Optimization	تحسين سريع
+Scan first, then change only what you tick	افحص أولاً، ثم غيّر ما تحدده فقط
+CPU Tuning	ضبط المعالج
+Power plan, core behaviour and processor limits	خطة الطاقة وسلوك الأنوية وحدود المعالج
+GPU Tuning	ضبط بطاقة الرسومات
+Clocks, power limit and fan curve	الترددات وحد الطاقة ومنحنى المروحة
+Memory Optimization	تحسين الذاكرة
+What uses your memory, and real pressure	ما الذي يستهلك ذاكرتك، والضغط الفعلي عليها
+Storage Optimization	تحسين التخزين
+Drive health, TRIM and clean-up	صحة الأقراص وTRIM والتنظيف
+Network & Ping	الشبكة وPing
+Latency, packet loss and adapter settings	زمن الاستجابة وفقدان الحزم وإعدادات المحوّل
+Gaming Optimization	تحسين الألعاب
+Per-game changes that undo themselves	تغييرات لكل لعبة تتراجع من تلقاء نفسها
+Process Manager	مدير العمليات
+Priorities, cores and background load	الأولويات والأنوية وحمل الخلفية
+Measure before and after a change	قِس قبل أي تغيير وبعده
+Windows Tweaks	إعدادات Windows
+System settings, each with its own undo	إعدادات النظام، ولكل منها تراجع خاص به
+Remove apps you do not use	أزل التطبيقات التي لا تستخدمها
+Optimization Profiles	ملفات التحسين
+Sets of changes you can apply together	مجموعات تغييرات يمكنك تطبيقها معًا
+Backup & Recovery	النسخ الاحتياطي والاستعادة
+Everything APEX changed, and the way back	كل ما غيّره APEX، وطريق الرجوع عنه
+Advanced Settings	الإعدادات المتقدمة
+Themes, safety and privacy	السمات والأمان والخصوصية
+New games set up	تم إعداد ألعاب جديدة
+Show or hide menu names	إظهار أسماء القائمة أو إخفاؤها
+Safe mode	الوضع الآمن
+Automation is off	التشغيل التلقائي متوقف
+Administrator access is active until APEX closes	صلاحية المسؤول فعالة حتى إغلاق APEX
+Standard rights	صلاحيات عادية
+Running without administrator rights. Windows asks you when a change needs them.	يعمل بدون صلاحيات المسؤول. يسألك Windows عندما يحتاج تغيير ما إليها.
+Open APEX	فتح APEX
+Apply game settings when a game starts	تطبيق إعدادات اللعبة عند تشغيلها
+Set up new games automatically	إعداد الألعاب الجديدة تلقائيًا
+Quit APEX	إنهاء APEX
+APEX is still running	ما زال APEX يعمل
+Click the icon beside the clock to open it, or right-click it to quit.	انقر الأيقونة بجوار الساعة لفتحه، أو انقرها بالزر الأيمن لإنهائه.
+APEX did not close normally last time. GPU settings were left at their defaults.	لم يُغلق APEX بشكل طبيعي في المرة الماضية. بقيت إعدادات بطاقة الرسومات على قيمها الافتراضية.
+Unfinished changes found	وُجدت تغييرات غير مكتملة
+{0} temporary gaming changes are still active.	عدد تغييرات الألعاب المؤقتة التي ما زالت فعالة: {0}.
+{0} changes were interrupted.	عدد التغييرات التي انقطعت: {0}.
+APEX closed before it could finish. {0}{1}Restore the original values?	أُغلق APEX قبل أن يكمل. {0}{1}هل تريد استعادة القيم الأصلية؟
+Restored {0} settings.	تمت استعادة {0} من الإعدادات.
+Emergency reset	إعادة ضبط طارئة
+This returns the GPU to stock settings and restores every Windows setting APEX changed. Apps you removed are not reinstalled.	يعيد هذا بطاقة الرسومات إلى إعدادات المصنع ويستعيد كل إعداد في Windows غيّره APEX. لا تُعاد التطبيقات التي أزلتها.
+Reset everything	إعادة ضبط كل شيء
+Some settings were not restored	لم تُستعد بعض الإعدادات
+Reset complete. {0} settings restored.	اكتملت إعادة الضبط. عدد الإعدادات المستعادة: {0}.
+Scan for games	البحث عن الألعاب
+Optimize selected	تحسين المحدد
+The emergency shortcut Ctrl+Alt+Shift+F12 is used by another program	اختصار الطوارئ Ctrl+Alt+Shift+F12 يستخدمه برنامج آخر
+CPU load	حمل المعالج
+GPU load	حمل بطاقة الرسومات
+Memory in use	الذاكرة المستخدمة
+Restore the value from before APEX changed it	استعادة القيمة التي كانت قبل أن يغيرها APEX
+Start mode	وضع البدء
+Needs restart	يتطلب إعادة التشغيل
+Needs sign-out	يتطلب تسجيل الخروج
+Briefly drops connection	يقطع الاتصال لحظات
+Restart the app	أعد تشغيل التطبيق
+No restart	بدون إعادة تشغيل
+Not available	غير متاح
+{0}, as recommended	{0}، كما هو موصى به
+{0}. Recommended: {1}	{0}. الموصى به: {1}
+turn off	إيقاف
+turn on	تشغيل
+Change {0}?	تغيير {0}؟
+{0}\n\nExpected effect: {1}\n\nThe current value is saved, so you can undo this at any time.	{0}\n\nالأثر المتوقع: {1}\n\nالقيمة الحالية محفوظة، ويمكنك التراجع في أي وقت.
+Change it	تغيير
+Keep this refresh rate?	الإبقاء على معدل التحديث هذا؟
+If the picture is black or unstable, do nothing. The previous rate returns by itself.	إذا كانت الصورة سوداء أو غير مستقرة، فلا تفعل شيئًا. سيعود المعدل السابق من تلقاء نفسه.
+Takes effect after a restart.	يسري بعد إعادة التشغيل.
+Expected effect	الأثر المتوقع
+Current value	القيمة الحالية
+Windows default	افتراضي Windows
+Needed to change	مطلوب للتغيير
+Not needed	غير مطلوب
+Documented by the vendor	موثق من الشركة المصنّعة
+Documented; benefit depends on the system, so benchmark it	موثق، لكن الفائدة تعتمد على الجهاز، لذا قِس الأداء
+Same value the Windows Settings app writes	القيمة نفسها التي يكتبها تطبيق إعدادات Windows
+Test this change	اختبار هذا التغيير
+Filter by name or description	تصفية بالاسم أو الوصف
+Filter settings	تصفية الإعدادات
+Reading current settings...	جارٍ قراءة الإعدادات الحالية...
+APEX logo	شعار APEX
+Keep settings	الإبقاء على الإعدادات
+Revert now	التراجع الآن
+Large cache	ذاكرة مخبئية كبيرة
+Temperature and power	الحرارة والطاقة
+Read through the PawnIO driver. Needs administrator permission.	تُقرأ عبر برنامج التشغيل PawnIO. تحتاج إلى إذن المسؤول.
+Windows does not expose CPU core temperature. APEX can read it through PawnIO, a signed driver you install yourself from pawnio.eu. APEX never installs a driver.	لا يتيح Windows حرارة أنوية المعالج. يستطيع APEX قراءتها عبر PawnIO، وهو برنامج تشغيل موقّع تثبته بنفسك من pawnio.eu. لا يثبت APEX أي برنامج تشغيل أبدًا.
+Read sensors	قراءة المستشعرات
+No extra sensors are readable without PawnIO.	لا يمكن قراءة مستشعرات إضافية بدون PawnIO.
+PawnIO website	موقع PawnIO
+Power plans	خطط الطاقة
+CPU undervolting	خفض جهد المعالج
+Not available in APEX. Intel and AMD offer no public interface for changing CPU voltage from other programs. Use the BIOS, Intel XTU or AMD Ryzen Master; locked CPUs and recent microcode may block it there too.	غير متاح في APEX. لا توفر Intel وAMD واجهة عامة تسمح لبرامج أخرى بتغيير جهد المعالج. استخدم BIOS أو Intel XTU أو AMD Ryzen Master، وقد تمنعه المعالجات المقفلة أو تحديثات Microcode الحديثة هناك أيضًا.
+{0} is active.	{0} هي الخطة الفعالة.
+Delete {0}?	حذف {0}؟
+This removes the plan APEX created.	يزيل هذا الخطة التي أنشأها APEX.
+Create from active plan	إنشاء من الخطة الفعالة
+Give the plan a name.	اكتب اسمًا للخطة.
+Plan created. Switch to it, then tune it below; your other plans stay unchanged.	أُنشئت الخطة. انتقل إليها ثم اضبطها أدناه، وستبقى خططك الأخرى دون تغيير.
+Firmware limits the CPU to {0}%: heat, power or current.	البرنامج الثابت يحد المعالج عند {0}%: بسبب الحرارة أو الطاقة أو التيار.
+No thermal or power limit active.	لا يوجد حد حراري أو حد طاقة فعال.
+{0} GHz average. {1}	المتوسط {0} GHz. {1}
+No GPU found	لم يُعثر على بطاقة رسومات
+Load %	الحمل %
+Temperature °C	الحرارة °C
+Raise the frame rate with AMD Software	ارفع معدل الإطارات باستخدام برنامج AMD
+APEX reads this card's sensors but does not change its clocks, power or fans. AMD Software: Adrenalin Edition can. For more frames, look at these there:	يقرأ APEX مستشعرات هذه البطاقة لكنه لا يغير تردداتها أو طاقتها أو مراوحها. يستطيع ذلك برنامج AMD Software: Adrenalin Edition. لمزيد من الإطارات، ابحث فيه عن هذه الميزات:
+One switch for the features below that your card and game support.	مفتاح واحد للميزات أدناه التي تدعمها بطاقتك ولعبتك.
+Renders at a lower resolution and scales up. A clear gain when the GPU is the limit, with a softer image. RX 5000 or newer, exclusive fullscreen.	يعرض بدقة أقل ثم يكبّر الصورة. مكسب واضح عندما تكون بطاقة الرسومات هي الحد، مع صورة أقل حدة. يتطلب RX 5000 أو أحدث وملء شاشة حصريًا.
+Lowers input delay when the GPU is the limit. It does not add frames.	يقلل تأخر الإدخال عندما تكون بطاقة الرسومات هي الحد. لا يضيف إطارات.
+Adds generated frames. Motion looks smoother, but input delay goes up.	يضيف إطارات مولّدة. تبدو الحركة أكثر سلاسة، لكن تأخر الإدخال يزداد.
+Off. Enable Resizable BAR in the BIOS.	متوقف. فعّل Resizable BAR من BIOS.
+Not reported for this chip.	غير متوفر لهذه الشريحة.
+About HYPR-RX	عن HYPR-RX
+AMD drivers	برامج تشغيل AMD
+Raise the frame rate with Intel Graphics Software	ارفع معدل الإطارات باستخدام Intel Graphics Software
+APEX reads this chip's sensors where the driver allows it, but does not change its clocks, power or fans. Intel Graphics Software can on Arc cards.	يقرأ APEX مستشعرات هذه الشريحة حيث يسمح برنامج التشغيل، لكنه لا يغير تردداتها أو طاقتها أو مراوحها. يستطيع Intel Graphics Software ذلك على بطاقات Arc.
+Turn it on in games that offer it. It renders at a lower resolution and scales up.	فعّله في الألعاب التي توفره. يعرض بدقة أقل ثم يكبّر الصورة.
+Off. Intel says Arc cards need it for best performance. Enable it in the BIOS.	متوقف. تقول Intel إن بطاقات Arc تحتاجه لأفضل أداء. فعّله من BIOS.
+Does not apply to integrated graphics.	لا ينطبق على الرسومات المدمجة.
+Integrated graphics use system memory, so two matched modules and XMP help more than any setting.	تستخدم الرسومات المدمجة ذاكرة النظام، لذا تفيد قطعتا ذاكرة متطابقتان مع XMP أكثر من أي إعداد.
+This card has its own memory.	لهذه البطاقة ذاكرتها الخاصة.
+Intel on Resizable BAR	Intel حول Resizable BAR
+Tuning is not available	الضبط غير متاح
+The NVIDIA driver did not answer. Install the current driver from NVIDIA, then restart APEX.	لم يستجب برنامج تشغيل NVIDIA. ثبّت أحدث إصدار من NVIDIA ثم أعد تشغيل APEX.
+APEX found no graphics card it can tune.	لم يعثر APEX على بطاقة رسومات يمكنه ضبطها.
+Not supported by this card or driver.	غير مدعوم من هذه البطاقة أو برنامج تشغيلها.
+Core clock offset	إزاحة تردد النواة
+Memory clock offset	إزاحة تردد الذاكرة
+Power limit	حد الطاقة
+Temperature limit	حد الحرارة
+Cap the core clock	تقييد تردد النواة
+Highest core clock	أعلى تردد للنواة
+Reset to stock	العودة إلى إعدادات المصنع
+GPU is at stock settings.	بطاقة الرسومات على إعدادات المصنع.
+Find a stable core offset	البحث عن إزاحة مستقرة للنواة
+New settings revert after 15 seconds unless you keep them, even if the screen goes black or APEX freezes. They last until you restart Windows. Ctrl+Alt+Shift+F12 resets everything.	تتراجع الإعدادات الجديدة بعد 15 ثانية ما لم تُبقِ عليها، حتى لو اسودّت الشاشة أو توقف APEX. وتستمر حتى تعيد تشغيل Windows. الاختصار Ctrl+Alt+Shift+F12 يعيد ضبط كل شيء.
+Clocks and limits	الترددات والحدود
+Keep these GPU settings?	الإبقاء على إعدادات بطاقة الرسومات هذه؟
+If you see flicker, artifacts or a black screen, do nothing. The previous settings return by themselves.	إذا رأيت وميضًا أو تشوهات أو شاشة سوداء، فلا تفعل شيئًا. ستعود الإعدادات السابقة من تلقاء نفسها.
+GPU settings kept until the next restart.	تم الإبقاء على إعدادات بطاقة الرسومات حتى إعادة التشغيل القادمة.
+Previous GPU settings restored.	تمت استعادة إعدادات بطاقة الرسومات السابقة.
+Stability test	اختبار الاستقرار
+Runs a repeatable Direct3D calculation and checks every result. A wrong result means the clocks are too high. Passing is a good sign, not proof: games stress other parts of the card, so test those too.	يجري حسابًا قابلاً للتكرار بتقنية Direct3D ويتحقق من كل نتيجة. النتيجة الخاطئة تعني أن الترددات مرتفعة أكثر من اللازم. النجاح علامة جيدة وليس دليلاً قاطعًا، فالألعاب ترهق أجزاء أخرى من البطاقة، لذا اختبرها أيضًا.
+Test for 1 minute	اختبار لمدة دقيقة
+Test for 10 minutes	اختبار لمدة 10 دقائق
+A test is already running.	هناك اختبار قيد التشغيل بالفعل.
+Two identical runs gave different results. These clocks are not stable.	أعطى تشغيلان متطابقان نتيجتين مختلفتين. هذه الترددات غير مستقرة.
+Peak temperature {0} °C.	أعلى حرارة {0} °C.
+APEX raises the core clock in steps of 15 MHz, up to +150, and tests each step for 20 seconds. It stops at the first error and backs off by 30 MHz. This takes up to 5 minutes, and the screen may flicker or the driver may reset once. Save your work and close games first.\n\nMemory clocks are not tuned automatically because errors there are harder to detect.	يرفع APEX تردد النواة بخطوات قدرها 15 MHz حتى +150، ويختبر كل خطوة لمدة 20 ثانية. يتوقف عند أول خطأ ويتراجع بمقدار 30 MHz. يستغرق هذا حتى 5 دقائق، وقد تومض الشاشة أو يُعاد ضبط برنامج التشغيل مرة واحدة. احفظ عملك وأغلق الألعاب أولاً.\n\nلا تُضبط ترددات الذاكرة تلقائيًا لأن أخطاءها أصعب في الاكتشاف.
+Reached the +150 MHz ceiling of this wizard.	تم بلوغ سقف هذا المعالج وهو +150 MHz.
+Testing +{0} MHz (stable so far: +{1})	جارٍ اختبار +{0} MHz (المستقر حتى الآن: +{1})
+Tuning cancelled. The GPU is at stock settings.	أُلغي الضبط. بطاقة الرسومات على إعدادات المصنع.
+Highest passing step: +{0} MHz. {1} Suggested: +{2} MHz.	أعلى خطوة ناجحة: +{0} MHz. {1} المقترح: +{2} MHz.
+Drag the points. The dashed line is the current temperature.	اسحب النقاط. الخط المتقطع هو الحرارة الحالية.
+Not applied yet.	لم يُطبق بعد.
+Fixed speed	سرعة ثابتة
+Apply curve	تطبيق المنحنى
+Fan curve active while APEX is open.	منحنى المروحة فعال ما دام APEX مفتوحًا.
+Automatic fans	مراوح تلقائية
+The graphics card controls its fans.	بطاقة الرسومات تتحكم في مراوحها.
+Reset curve	إعادة ضبط المنحنى
+Apply fixed speed	تطبيق السرعة الثابتة
+Fixed fan speed active while APEX is open.	سرعة المروحة الثابتة فعالة ما دام APEX مفتوحًا.
+Fans go to 100% at 86 °C whatever you choose, and return to automatic when APEX closes.	تصل المراوح إلى 100% عند 86 °C مهما كان اختيارك، وتعود إلى الوضع التلقائي عند إغلاق APEX.
+Fill in a mild undervolt	تعبئة خفض جهد معتدل
+Filled in above: +90 MHz with an 1830 MHz cap. Review it, press Apply, then run the stability test.	تمت التعبئة أعلاه: +90 MHz مع حد 1830 MHz. راجعه واضغط تطبيق، ثم شغّل اختبار الاستقرار.
+All games (base profile)	كل الألعاب (الملف الأساسي)
+Custom ({0})	مخصص ({0})
+all games	كل الألعاب
+{0} set for {1}. Restart the game to use it.	تم ضبط {0} لـ {1}. أعد تشغيل اللعبة لاستخدامه.
+NVIDIA driver profile	ملف برنامج تشغيل NVIDIA
+{0}% load	الحمل {0}%
+{0} video memory in use	ذاكرة الرسومات المستخدمة {0}
+{0} MHz core	النواة {0} MHz
+{0} MHz memory	الذاكرة {0} MHz
+fan {0}%	المروحة {0}%
+{0} MHz core, {1} MHz memory, {2} °C, {3} of {4} W, fan {5}%, state P{6}, PCIe {7}. Limited by: {8}.	النواة {0} MHz، الذاكرة {1} MHz، {2} °C، {3} من {4} W، المروحة {5}%، الحالة P{6}، PCIe {7}. الحد الحالي: {8}.
+Hot Spot	النقطة الساخنة
+not reported	غير متوفر
+not reported by this card	لا توفره هذه البطاقة
+Hotspot: {0}.   Memory temperature: {1}.   Resizable BAR: {2}.	النقطة الساخنة: {0}.   حرارة الذاكرة: {1}.   Resizable BAR: {2}.
+Extra GPU sensors are not available.	مستشعرات بطاقة الرسومات الإضافية غير متاحة.
+Private memory (MB)	الذاكرة الخاصة (MB)
+In RAM (MB)	في الذاكرة (MB)
+When free memory drops below	عندما تقل الذاكرة الحرة عن
+and the standby list is above	وتتجاوز قائمة الاستعداد
+Clear the standby list automatically under memory pressure	تفريغ قائمة الاستعداد تلقائيًا عند ضغط الذاكرة
+Usage, last 5 minutes	الاستخدام خلال آخر 5 دقائق
+In use	قيد الاستخدام
+Standby (cache)	الاستعداد (ذاكرة مخبئية)
+Standby list	قائمة الاستعداد
+Standby memory is cache that Windows hands to programs instantly, so it is not wasted. Clearing it makes files load from disk again. It helps only in the rare case where a game stutters while free memory is near zero.	ذاكرة الاستعداد هي ذاكرة مخبئية يمنحها Windows للبرامج فورًا، فهي ليست مهدرة. تفريغها يجعل الملفات تُحمّل من القرص مجددًا. يفيد فقط في الحالة النادرة التي تتقطع فيها لعبة والذاكرة الحرة قريبة من الصفر.
+Runs at most every 5 minutes, and only while administrator access is active.	يعمل مرة كل 5 دقائق على الأكثر، وفقط عندما تكون صلاحية المسؤول فعالة.
+Clear now	تفريغ الآن
+Standby list went from {0} to {1}.	انتقلت قائمة الاستعداد من {0} إلى {1}.
+Tell me when memory is almost full	أخبرني عندما تكاد الذاكرة تمتلئ
+Apps using the most memory	التطبيقات الأكثر استخدامًا للذاكرة
+{0}, {1} {2}, running at {3} MT/s (rated {4})	{0}، {1} {2}، تعمل بسرعة {3} MT/s (المقررة {4})
+: single channel, which halves memory bandwidth	: قناة واحدة، وهذا يخفض عرض نطاق الذاكرة إلى النصف
+{0} of {1} used{2}	المستخدم {0} من {1}{2}
+Probably off: memory runs below its rated speed. Turn it on in the BIOS.	متوقف على الأرجح: تعمل الذاكرة بأقل من سرعتها المقررة. فعّله من BIOS.
+Memory runs at the speed its firmware reports. Windows does not expose whether an XMP or EXPO profile is selected.	تعمل الذاكرة بالسرعة التي يبلّغ عنها برنامجها الثابت. لا يوضح Windows هل اختير ملف XMP أو EXPO.
+Windows does not expose memory timings. Check the BIOS or CPU-Z.	لا يتيح Windows توقيتات الذاكرة. راجع BIOS أو CPU-Z.
+No app shows steady memory growth. Detection needs at least 10 minutes of data.	لا يوجد تطبيق تنمو ذاكرته باستمرار. يحتاج الاكتشاف إلى بيانات 10 دقائق على الأقل.
+{0} (+{1} MB per minute)	{0} (+{1} MB في الدقيقة)
+Growing steadily, possibly a leak: {0}	ينمو باستمرار، وقد يكون تسرّبًا: {0}
+{0} of {1} in use, {2} standby, {3} free. Commit {4} of {5}. Hard faults {6}/s.	المستخدم {0} من {1}، الاستعداد {2}، الحر {3}. الملتزَم به {4} من {5}. أخطاء الصفحات {6} في الثانية.
+Read health and temperature	قراءة الصحة والحرارة
+Clean up	تنظيف
+Find what uses space	اعرف ما الذي يشغل المساحة
+Largest files	أكبر الملفات
+Folder sizes	أحجام المجلدات
+This drive does not report health counters to Windows.	لا يبلّغ هذا القرص Windows بعدادات الصحة.
+{0}% of rated wear used	استُهلك {0}% من العمر المقرر
+{0} hours powered on	ساعات التشغيل: {0}
+{0} uncorrected read errors	أخطاء قراءة غير مصححة: {0}
+No counters reported.	لا توجد عدادات.
+{0} free of {1}	المساحة الحرة {0} من {1}
+This drive has no volume to test.	لا توجد على هذا القرص وحدة تخزين لاختبارها.
+storage page	صفحة التخزين
+{0}: {1} {2} (varies {3}%)	{0}: {1} {2} (التفاوت {3}%)
+Send TRIM to {0}	إرسال TRIM إلى {0}
+TRIM sent to {0}.	أُرسل TRIM إلى {0}.
+{0}\n\nThis permanently deletes about {1} files ({2}) from:\n{3}\n\nFiles in use are skipped.	{0}\n\nيحذف هذا نهائيًا نحو {1} ملف ({2}) من:\n{3}\n\nتُتخطى الملفات قيد الاستخدام.
+Freed {0}. {1} files were in use.	تم تحرير {0}. عدد الملفات قيد الاستخدام: {1}.
+Nothing to clean.	لا يوجد ما يُنظَّف.
+Searching {0}...	جارٍ البحث في {0}...
+Size (MB)	الحجم (MB)
+Double-click a file to show it in Explorer. APEX does not delete these.	انقر ملفًا مرتين لعرضه في مستكشف الملفات. لا يحذف APEX هذه الملفات.
+Now: busiest drive {0}% active, {1} ms per operation, read {2}, write {3}.	الآن: نشاط أكثر الأقراص انشغالاً {0}%، {1} ms لكل عملية، القراءة {2}، الكتابة {3}.
+Preinstalled apps	التطبيقات المثبتة مسبقًا
+Removes Copilot, promotional and leftover apps for your account. Apps few people miss are ticked already. Choose Advanced or Aggressive to see apps you may use, and read the note beside each. Windows components, the Store, codecs, gaming services and security apps are never listed.	يزيل Copilot والتطبيقات الدعائية والمتبقية من حسابك. التطبيقات التي قلّما يفتقدها أحد محددة مسبقًا. اختر متقدم أو شامل لعرض تطبيقات قد تستخدمها، واقرأ الملاحظة بجانب كل منها. لا تُدرج أبدًا مكونات Windows أو المتجر أو برامج الترميز أو خدمات الألعاب أو تطبيقات الأمان.
+Copilot and AI features	ميزات Copilot والذكاء الاصطناعي
+Removing the Copilot app does not turn off the AI parts built into Windows, Paint and Edge. These switches do, and each can be undone.	إزالة تطبيق Copilot لا توقف أجزاء الذكاء الاصطناعي المدمجة في Windows وPaint وEdge. هذه المفاتيح توقفها، ويمكن التراجع عن كل منها.
+Turn all off	إيقاف الكل
+Removed with APEX	أُزيلت بواسطة APEX
+Startup apps	تطبيقات بدء التشغيل
+Turning an app off here stops it from opening when you sign in. It still works normally.	إيقاف تطبيق هنا يمنعه من الفتح عند تسجيل الدخول. ويبقى يعمل بشكل طبيعي.
+Optional services, scheduled tasks, privacy options and Windows features are on the Windows Tweaks page, where each can be undone.	الخدمات الاختيارية والمهام المجدولة وخيارات الخصوصية وميزات Windows موجودة في صفحة إعدادات Windows، ويمكن التراجع عن كل منها.
+Open Windows Tweaks	فتح إعدادات Windows
+All of them are off already.	كلها متوقفة بالفعل.
+Turn off AI features?	إيقاف ميزات الذكاء الاصطناعي؟
+{0}\n\nWindows asks for administrator rights once. You can undo each switch, but Recall snapshots that Windows deletes do not come back.	{0}\n\nيطلب Windows صلاحيات المسؤول مرة واحدة. يمكنك التراجع عن كل مفتاح، لكن لقطات Recall التي يحذفها Windows لا تعود.
+Turn off	إيقاف
+Turned off {0}. Restart Windows to finish.	تم إيقاف {0}. أعد تشغيل Windows للإنهاء.
+Some were not changed	لم يتغير بعضها
+Remove selected ({0})	إزالة المحدد ({0})
+Nothing else depends on it.	لا يعتمد عليه شيء آخر.
+None of the listed apps are installed.	لا يوجد أي من التطبيقات المدرجة على الجهاز.
+No unnecessary apps are left. Choose Advanced to see more.	لم تبقَ تطبيقات غير ضرورية. اختر متقدم لعرض المزيد.
+Remove selected	إزالة المحدد
+Select at least one app.	حدد تطبيقًا واحدًا على الأقل.
+Remove {0} {1}?	إزالة {0} {1}؟
+nothing else depends on it	لا يعتمد عليه شيء آخر
+{0}\n\nApp data on this PC is deleted. You can reinstall the apps from the Microsoft Store.	{0}\n\nتُحذف بيانات التطبيقات من هذا الجهاز. يمكنك إعادة تثبيت التطبيقات من Microsoft Store.
+Removed {0}.	تمت إزالة {0}.
+Nothing removed.	لم يُزل شيء.
+Reinstall from Store	إعادة التثبيت من المتجر
+Open Task Manager for all-user entries	فتح مدير المهام لإدخالات جميع المستخدمين
+Profile name	اسم الملف
+Create your own	أنشئ ملفك الخاص
+Saves every setting that currently differs from the Windows default.	يحفظ كل إعداد يختلف حاليًا عن افتراضي Windows.
+Save current settings	حفظ الإعدادات الحالية
+Give the profile a name.	اكتب اسمًا للملف.
+That name is taken.	هذا الاسم مستخدم.
+{0} settings saved on {1}	حُفظ {0} من الإعدادات في {1}
+Import from file	استيراد من ملف
+The file is too large to be an APEX profile.	الملف أكبر من أن يكون ملف APEX.
+Skipped {0} that do not exist on this PC.	تم تخطي {0} لا وجود لها على هذا الجهاز.
+Imported {0} with {1} settings.{2}	تم استيراد {0} وفيه {1} من الإعدادات.{2}
+To switch profiles automatically, choose one for a game on the Gaming Optimization page.	لتبديل الملفات تلقائيًا، اختر ملفًا للعبة في صفحة تحسين الألعاب.
+Review and apply	مراجعة وتطبيق
+Profile exported.	تم تصدير الملف.
+Settings it applied stay as they are.	تبقى الإعدادات التي طبقها كما هي.
+This PC already matches {0}.	هذا الجهاز يطابق {0} بالفعل.
+{0} settings in this profile do not apply to this PC.	عدد إعدادات هذا الملف التي لا تنطبق على هذا الجهاز: {0}.
+Apply {0}	تطبيق {0}
+Apply selected	تطبيق المحدد
+Restart Windows to finish.	أعد تشغيل Windows للإنهاء.
+{0} applied: {1} settings.{2}	تم تطبيق {0}: {1} من الإعدادات.{2}
+Partly applied	طُبق جزئيًا
+{0} settings changed.{1}\n\nNot changed:\n{2}	تغير {0} من الإعدادات.{1}\n\nلم يتغير:\n{2}
+Set to	القيمة المضبوطة
+Active changes	التغييرات الفعالة
+Saves all current settings, the power plan, IP configuration, GPU settings and registry exports to a folder. The .reg and .pow files work without APEX.	يحفظ كل الإعدادات الحالية وخطة الطاقة وتكوين IP وإعدادات بطاقة الرسومات ونسخ السجل في مجلد. تعمل ملفات .reg و.pow بدون APEX.
+Create backup	إنشاء نسخة احتياطية
+Backup created with gaps	أُنشئت النسخة الاحتياطية مع نواقص
+Backup created.	أُنشئت النسخة الاحتياطية.
+Create Windows restore point	إنشاء نقطة استعادة Windows
+APEX manual restore point	نقطة استعادة يدوية من APEX
+Restore point requested. Windows creates at most one per 24 hours.	طُلبت نقطة استعادة. ينشئ Windows واحدة على الأكثر كل 24 ساعة.
+Open System Restore	فتح استعادة النظام
+Returns the GPU to stock and undoes every APEX change. Works from anywhere with Ctrl+Alt+Shift+F12 while APEX is open. If APEX does not start properly, hold Shift while opening it for safe mode, or run Apex.exe --emergency-reset.	يعيد بطاقة الرسومات إلى إعدادات المصنع ويتراجع عن كل تغييرات APEX. يعمل من أي مكان بالاختصار Ctrl+Alt+Shift+F12 ما دام APEX مفتوحًا. إذا لم يبدأ APEX بشكل صحيح، فاضغط Shift أثناء فتحه للدخول إلى الوضع الآمن، أو شغّل Apex.exe --emergency-reset.
+Change history	سجل التغييرات
+APEX has no active changes on this PC.	لا توجد تغييرات فعالة من APEX على هذا الجهاز.
+, temporary for a game	، مؤقت للعبة
+, interrupted	، انقطع
+Set to {0} on {1}{2}{3}	ضُبط على {0} في {1}{2}{3}
+Undo all changes	التراجع عن كل التغييرات
+Undo all changes?	التراجع عن كل التغييرات؟
+This restores the original value of {0} settings.	يستعيد هذا القيم الأصلية لـ {0} من الإعدادات.
+Undo all	تراجع عن الكل
+Failed: {0}	فشل: {0}
+Accent colour code	رمز لون التمييز
+Use code	استخدام الرمز
+Enter a colour like #4C9DFF.	أدخل لونًا مثل #4C9DFF.
+Theme colour	لون السمة
+Set by the theme	حسب السمة
+Slim, icons with names	ضيقة، أيقونات مع أسماء
+Tabs on top	تبويبات في الأعلى
+Tiles on top	مربعات في الأعلى
+Dock at the bottom	شريط في الأسفل
+Menu position	موضع القائمة
+Keep running in the background when I close the window	مواصلة العمل في الخلفية عند إغلاق النافذة
+Start with Windows, without opening the window	البدء مع Windows دون فتح النافذة
+An icon beside the clock opens APEX again; right-click it to quit. APEX needs to be running to apply game settings, process rules and automatic game setup.	أيقونة بجوار الساعة تفتح APEX مجددًا، وانقرها بالزر الأيمن لإنهائه. يجب أن يكون APEX قيد التشغيل لتطبيق إعدادات الألعاب وقواعد العمليات والإعداد التلقائي للألعاب.
+Every theme works with every menu.	كل سمة تعمل مع كل قائمة.
+Accent colour	لون التمييز
+Saved separately for each theme. Colours that would be hard to read are adjusted.	يُحفظ لكل سمة على حدة. تُعدّل الألوان التي تصعب قراءتها.
+Reduce motion	تقليل الحركة
+Create a Windows restore point before system changes (at most once a day)	إنشاء نقطة استعادة Windows قبل تغييرات النظام (مرة يوميًا على الأكثر)
+APEX saves original values whether or not this is on.	يحفظ APEX القيم الأصلية سواء كان هذا مفعّلاً أم لا.
+Permissions and privacy	الأذونات والخصوصية
+APEX runs without administrator rights. When a change needs them, a separate helper starts after Windows asks you, accepts only a fixed list of actions, and closes with APEX. There is no background service; APEX keeps running after you close it only if you turn that on above.\n\nAPEX sends no data about you or this PC. It contacts the internet only for tests: ping to 1.1.1.1 on the dashboard and network pages, and the servers named in each test when you start it.	يعمل APEX بدون صلاحيات المسؤول. عندما يحتاج تغيير إليها، يبدأ برنامج مساعد منفصل بعد أن يسألك Windows، ولا يقبل إلا قائمة ثابتة من الإجراءات، ويُغلق مع APEX. لا توجد خدمة خلفية، ولا يواصل APEX العمل بعد إغلاقه إلا إذا فعّلت ذلك أعلاه.\n\nلا يرسل APEX أي بيانات عنك أو عن هذا الجهاز. ولا يتصل بالإنترنت إلا للاختبارات: ping إلى 1.1.1.1 في لوحة المعلومات وصفحات الشبكة، والخوادم المذكورة في كل اختبار عند تشغيله.
+Optional components	المكونات الاختيارية
+CPU sensors	مستشعرات المعالج
+PawnIO is installed	PawnIO مثبت
+PawnIO is not installed, so CPU temperature is not available	PawnIO غير مثبت، لذا حرارة المعالج غير متاحة
+GPU control	التحكم في بطاقة الرسومات
+NVML from your NVIDIA driver	NVML من برنامج تشغيل NVIDIA لديك
+Sensors only; tune it with {0}'s own software	مستشعرات فقط، اضبطها ببرنامج {0} نفسه
+No supported driver found	لم يُعثر على برنامج تشغيل مدعوم
+Frame capture	التقاط الإطارات
+PresentMon 2.6.1, included	PresentMon 2.6.1، مضمّن
+Data folder	مجلد البيانات
+Open data folder	فتح مجلد البيانات
+Open log	فتح السجل
+The log is empty.	السجل فارغ.
+.NET, Microsoft.Data.Sqlite and System.Management (MIT), LibreHardwareMonitor and its helper libraries (MPL-2.0), HidSharp and SQLitePCLRaw (Apache-2.0), PresentMon (MIT), SQLite (public domain). Details are in THIRD-PARTY.md.	.NET وMicrosoft.Data.Sqlite وSystem.Management (MIT)، LibreHardwareMonitor ومكتباته المساعدة (MPL-2.0)، HidSharp وSQLitePCLRaw (Apache-2.0)، PresentMon (MIT)، SQLite (ملكية عامة). التفاصيل في THIRD-PARTY.md.
+Video memory	ذاكرة الرسومات
+GPU temperature	حرارة بطاقة الرسومات
+GPU power	طاقة بطاقة الرسومات
+Busiest disk	القرص الأكثر انشغالاً
+Ping to 1.1.1.1	Ping إلى 1.1.1.1
+Load, last 5 minutes	الحمل خلال آخر 5 دقائق
+Network, last 5 minutes	الشبكة خلال آخر 5 دقائق
+Current limits	الحدود الحالية
+PCIe link	وصلة PCIe
+Hard faults	أخطاء الصفحات
+This PC	هذا الجهاز
+({0} performance, {1} efficiency)	({0} للأداء، {1} للكفاءة)
+{0}, {1} cores / {2} threads{3}	{0}، {1} نواة / {2} مسار{3}
+{0}, driver {1}	{0}، برنامج التشغيل {1}
+, Resizable BAR {0}	، Resizable BAR {0}
+{0} GB {1} at {2} MT/s	{0} GB {1} بسرعة {2} MT/s
+{0} GB: {1} ({2} of {3} slots)	{0} GB: {1} ({2} من {3} فتحات)
+, not connected	، غير متصل
+{0}, build {1}	{0}، الإصدار {1}
+No reply	لا يوجد رد
+Range {0}-{1} ms, {2} lost	المدى {0}-{1} ms، المفقود {2}
+{0} GHz average	المتوسط {0} GHz
+Read {0}, write {1}	القراءة {0}، الكتابة {1}
+, memory {0} MHz	، الذاكرة {0} MHz
+Clock not available	التردد غير متاح
+Fan {0}%	المروحة {0}%
+Not reported by this GPU	لا توفره بطاقة الرسومات هذه
+Limit {0} W	الحد {0} W
+Firmware holds clocks to {0}%	البرنامج الثابت يقيد الترددات عند {0}%
+No firmware limit	لا يوجد حد من البرنامج الثابت
+No limit active	لا يوجد حد فعال
+Not reported	غير متوفر
+The scan reads settings, watches load for 6 seconds and pings your router. It changes nothing.	يقرأ الفحص الإعدادات ويراقب الحمل 6 ثوانٍ ويرسل ping إلى الموجّه. لا يغير شيئًا.
+Include a bufferbloat test (downloads and uploads test data at Cloudflare for about 30 seconds)	تضمين اختبار Bufferbloat (ينزّل ويرفع بيانات اختبار لدى Cloudflare لنحو 30 ثانية)
+Scan this PC	فحص هذا الجهاز
+Reading settings	جارٍ قراءة الإعدادات
+Watching system load	جارٍ مراقبة حمل النظام
+Settings to change	الإعدادات المراد تغييرها
+What the scan found	نتائج الفحص
+Worth fixing	يستحق الإصلاح
+Tick at least one setting.	حدد إعدادًا واحدًا على الأقل.
+Not changed	لم يتغير
+Original values are saved and can be restored in Backup & Recovery.	القيم الأصلية محفوظة ويمكن استعادتها من النسخ الاحتياطي والاستعادة.
+Scanned at {0}. {1} things worth fixing, {2} can be changed here.	فُحص في {0}. أمور تستحق الإصلاح: {1}، ويمكن تغيير {2} منها هنا.
+From the iGust pack	من حزمة iGust
+Server to monitor	الخادم المراد مراقبته
+Live ping	Ping مباشر
+Monitor this server	مراقبة هذا الخادم
+Any host name or IP, for example your game server	أي اسم مضيف أو عنوان IP، مثل خادم لعبتك
+Stability, 0-100	الاستقرار، 0-100
+Find where delay comes from	اعرف مصدر التأخير
+Pings your router, your provider and the server at the same time, so local, ISP and server delay can be told apart.	يرسل ping إلى الموجّه ومزوّد الخدمة والخادم في الوقت نفسه، للتمييز بين تأخير الشبكة المحلية والمزوّد والخادم.
+Analyse path	تحليل المسار
+not found	غير موجود
+does not answer ping	لا يرد على ping
+{0} ms, jitter {1} ms, loss {2}%	{0} ms، التذبذب {1} ms، الفقدان {2}%
+Your router	الموجّه
+Provider's first hop	أول نقطة لدى المزوّد
+Name lookup	البحث عن الاسم
+{0} ms, once before connecting. Not part of ping.	{0} ms، مرة واحدة قبل الاتصال. ليس جزءًا من ping.
+Not needed for an IP address	غير مطلوب لعنوان IP
+Measures how much ping rises while the connection is busy. Uses about 10 seconds each of full-speed download and upload with Cloudflare's speed test servers (can use several hundred MB).	يقيس مقدار ارتفاع ping عند انشغال الاتصال. يستخدم نحو 10 ثوانٍ لكل من التنزيل والرفع بأقصى سرعة مع خوادم اختبار السرعة لدى Cloudflare (قد يستهلك عدة مئات من MB).
+Run test	تشغيل الاختبار
+{0} ms (+{1}) at {2} Mbit/s	{0} ms (+{1}) عند {2} Mbit/s
+Ping while uploading	Ping أثناء الرفع
+network page	صفحة الشبكة
+Shows every router between you and the server.	يعرض كل موجّه بينك وبين الخادم.
+Trace route	تتبع المسار
+No reply (many routers stay silent)	لا رد (كثير من الموجّهات لا ترد)
+Closest region	أقرب منطقة
+Connection time to AWS data centres, where many games host servers.	زمن الاتصال بمراكز بيانات AWS، حيث تستضيف ألعاب كثيرة خوادمها.
+Compare regions	مقارنة المناطق
+no reply	لا رد
+DNS speed	سرعة DNS
+Times 24 lookups per server. Faster DNS speeds up opening sites and menus; it does not change ping in a match.	يقيس 24 عملية بحث لكل خادم. يسرّع DNS الأسرع فتح المواقع والقوائم، لكنه لا يغير ping أثناء اللعب.
+Compare DNS servers	مقارنة خوادم DNS
+{0} ms typical, {1} ms slow lookups, {2} failed	المعتاد {0} ms، عمليات البحث البطيئة {1} ms، الفاشلة {2}
+No server answered reliably.	لم يرد أي خادم بشكل موثوق.
+Your current DNS is as fast as the others. Keep it.	خادم DNS الحالي سريع مثل غيره. أبقِ عليه.
+{0} was fastest. You can select it under DNS servers below.	{0} كان الأسرع. يمكنك اختياره ضمن خوادم DNS أدناه.
+Packet size (MTU)	حجم الحزمة (MTU)
+Finds the largest packet that reaches the server in one piece.	يجد أكبر حزمة تصل إلى الخادم قطعة واحدة.
+Test MTU	اختبار MTU
+The server or a firewall blocks this test.	الخادم أو جدار حماية يمنع هذا الاختبار.
+1500: the full Ethernet size. Nothing to change.	1500: الحجم الكامل لشبكة Ethernet. لا حاجة إلى تغيير.
+{0}. If your adapter is set higher, choose the closest lower value under MTU below.	{0}. إذا كان محوّلك مضبوطًا على قيمة أعلى، فاختر أقرب قيمة أقل ضمن MTU أدناه.
+Traffic by app	حركة البيانات حسب التطبيق
+TCP traffic per process. Games mostly use UDP, and browsers may use QUIC, which Windows does not count here.	حركة TCP لكل عملية. تستخدم الألعاب UDP غالبًا، وقد تستخدم المتصفحات QUIC، ولا يحسبهما Windows هنا.
+Restores only network settings that APEX changed.	يستعيد فقط إعدادات الشبكة التي غيّرها APEX.
+Undo network changes	التراجع عن تغييرات الشبكة
+Restored {0} network settings.	تمت استعادة {0} من إعدادات الشبكة.
+Executable name	اسم الملف التنفيذي
+Upload limit	حد الرفع
+Mark this app's traffic as high priority (DSCP 46)	تمييز حركة هذا التطبيق بأولوية عالية (DSCP 46)
+Limit or prioritise an app	تقييد تطبيق أو إعطاؤه الأولوية
+Uses Windows QoS policies. They shape uploads only, end at the next restart, and priority marks matter only if your router honours them.	يستخدم سياسات QoS في Windows. تنظم الرفع فقط وتنتهي عند إعادة التشغيل القادمة، ولا تفيد علامات الأولوية إلا إذا كان الموجّه يحترمها.
+Policy active for {0}.	السياسة فعالة لـ {0}.
+Remove all limits	إزالة كل القيود
+All APEX network limits removed.	أُزيلت كل قيود الشبكة من APEX.
+No significant TCP traffic.	لا توجد حركة TCP تُذكر.
+down {0}, up {1}	تنزيل {0}، رفع {1}
+No reply. This server may block ping; games on it can still work.	لا رد. قد يمنع هذا الخادم ping، ومع ذلك قد تعمل الألعاب عليه.
+Bufferbloat +{0} ms.	Bufferbloat +{0} ms.
+Now {0}.  Typical {1} ms, range {2}-{3} ms.\nJitter {4} ms.  Lost {5}% of {6}.{7}	الآن {0}.  المعتاد {1} ms، المدى {2}-{3} ms.\nالتذبذب {4} ms.  المفقود {5}% من {6}.{7}
+No Wi-Fi connection.	لا يوجد اتصال Wi-Fi.
+{0}: {1}% signal{2}, {3}, channel {4}, {5}, link {6}/{7} Mbit/s. {8} other networks on this channel.\n{9}	{0}: الإشارة {1}%{2}، {3}، القناة {4}، {5}، الوصلة {6}/{7} Mbit/s. الشبكات الأخرى على هذه القناة: {8}.\n{9}
+Apply a game's settings when it starts and undo them when it closes	تطبيق إعدادات اللعبة عند تشغيلها والتراجع عنها عند إغلاقها
+Look for new games every 30 minutes and set them up automatically	البحث عن ألعاب جديدة كل 30 دقيقة وإعدادها تلقائيًا
+Keep APEX running in the background when I close the window	إبقاء APEX يعمل في الخلفية عند إغلاق النافذة
+Scan and optimize	البحث والتحسين
+Finds games from Steam, Epic, Xbox, GOG, EA, Ubisoft, Battle.net and Riot, plus anything Windows has recognised as a game. Then it gives each one settings that suit this PC. The scan only reads.	يعثر على ألعاب Steam وEpic وXbox وGOG وEA وUbisoft وBattle.net وRiot، وكل ما تعرّف عليه Windows كلعبة. ثم يعطي كل لعبة إعدادات تناسب هذا الجهاز. البحث يقرأ فقط.
+Gaming mode	وضع الألعاب
+Add from Steam or Epic	إضافة من Steam أو Epic
+Browse for a game	تحديد لعبة يدويًا
+Choose the game's program file	اختر ملف تشغيل اللعبة
+Recent activity	النشاط الأخير
+Looking for games...	جارٍ البحث عن الألعاب...
+{0} already in your list.	في قائمتك بالفعل: {0}.
+Found {0} {1}.{2}	عدد الألعاب التي عُثر عليها: {0}.{2}
+{0} ({1}): the program file was not clear. Add it with Browse for a game.	{0} ({1}): لم يتضح ملف التشغيل. أضفها عبر تحديد لعبة يدويًا.
+Also set {0} Windows gaming {1} as recommended	ضبط إعدادات الألعاب في Windows أيضًا كما هو موصى به ({0})
+Add a game with Browse for a game below.	أضف لعبة عبر تحديد لعبة يدويًا أدناه.
+Everything found is already set up.	كل ما عُثر عليه معدّ بالفعل.
+While a selected game runs: slightly higher priority, the High performance power plan on desktops that use Balanced, and lower priority for animated wallpaper. All of it is undone when the game closes. You can change each game below.	أثناء تشغيل اللعبة المحددة: أولوية أعلى قليلاً، وخطة الأداء العالي على أجهزة سطح المكتب التي تستخدم الخطة المتوازنة، وأولوية أقل لخلفيات الشاشة المتحركة. يُلغى كل ذلك عند إغلاق اللعبة. يمكنك تغيير كل لعبة أدناه.
+Select at least one game.	حدد لعبة واحدة على الأقل.
+Some settings were not changed	لم تتغير بعض الإعدادات
+and {0} Windows settings changed	وتغير {0} من إعدادات Windows
+No Steam or Epic games were found.	لم يُعثر على ألعاب Steam أو Epic.
+Add a game	إضافة لعبة
+Next, choose the program file that runs the game.	بعد ذلك، اختر الملف الذي يشغّل اللعبة.
+Choose the program file for {0}	اختر ملف تشغيل {0}
+That game is already in the list.	هذه اللعبة موجودة في القائمة.
+Do not change	بدون تغيير
+Above normal	أعلى من العادي
+Always run on the high-performance graphics card	التشغيل دائمًا على بطاقة الرسومات عالية الأداء
+Use GPU settings (keep some on the GPU Tuning page first)	استخدام إعدادات بطاقة الرسومات (احفظ بعضها أولاً من صفحة ضبط بطاقة الرسومات)
+Use GPU settings ({0})	استخدام إعدادات بطاقة الرسومات ({0})
+Limit background Windows downloads to 10% (asks for administrator)	تقييد تنزيلات Windows في الخلفية عند 10% (يطلب صلاحية المسؤول)
+Pause Wi-Fi scanning (helps only if ping spikes at regular intervals)	إيقاف بحث Wi-Fi مؤقتًا (يفيد فقط إذا ارتفع ping على فترات منتظمة)
+Turn off fullscreen optimizations for this game	إيقاف تحسينات ملء الشاشة لهذه اللعبة
+Background apps to slow down	تطبيقات الخلفية المراد إبطاؤها
+Power plan	خطة الطاقة
+Process priority	أولوية العملية
+CPU cores	أنوية المعالج
+Optimization profile	ملف التحسين
+Only profile settings that work without a restart are used.	تُستخدم فقط إعدادات الملف التي تعمل دون إعادة تشغيل.
+Background apps to slow down while playing	تطبيقات الخلفية المراد إبطاؤها أثناء اللعب
+, cap {0} MHz	، الحد {0} MHz
+core {0}, memory {1}{2}{3}	النواة {0}، الذاكرة {1}{2}{3}
+No games yet. Scan above, or add one yourself.	لا توجد ألعاب بعد. ابحث أعلاه أو أضف لعبة بنفسك.
+large-cache cores	أنوية الذاكرة المخبئية الكبيرة
+GPU {0}	بطاقة الرسومات {0}
+slows {0} apps	يبطئ {0} من التطبيقات
+limits downloads	يقيد التنزيلات
+pauses Wi-Fi scanning	يوقف بحث Wi-Fi مؤقتًا
+No actions chosen	لم تُختر إجراءات
+Measure FPS	قياس FPS
+Off in safe mode.	متوقف في الوضع الآمن.
+{0} is running with its settings applied.	{0} قيد التشغيل بإعداداتها المطبقة.
+Waiting for a game from your list. APEX must be open or running in the background.	بانتظار لعبة من قائمتك. يجب أن يكون APEX مفتوحًا أو يعمل في الخلفية.
+Nothing yet.	لا شيء بعد.
+CPU %	المعالج %
+Memory (MB)	الذاكرة (MB)
+I/O (KB/s)	الإدخال/الإخراج (KB/s)
+Filter processes	تصفية العمليات
+Filter by name	تصفية بالاسم
+Below normal	أقل من العادي
+Efficiency mode	وضع الكفاءة
+Select a process first.	حدد عملية أولاً.
+{0} is a system, security or anti-cheat process, so APEX leaves it alone.	{0} عملية تخص النظام أو الأمان أو مكافحة الغش، لذا لا يمسها APEX.
+Act when total CPU use is above	التدخل عندما يتجاوز استخدام المعالج الكلي
+on background apps using more than	مع تطبيقات الخلفية التي تستخدم أكثر من
+Automatic balancing	موازنة تلقائية
+Lower background apps that compete with what you are using	خفض أولوية تطبيقات الخلفية التي تنافس ما تستخدمه
+Also use Windows efficiency mode on them	استخدام وضع الكفاءة في Windows معها أيضًا
+Apply now	تطبيق الآن
+{0}: {1}. Lasts until it closes.	{0}: {1}. يستمر حتى إغلاقه.
+Always apply to this app	التطبيق دائمًا على هذا البرنامج
+Rule saved for {0}.	حُفظت القاعدة لـ {0}.
+Pin to exact cores	التثبيت على أنوية محددة
+CPU core choices use CPU Sets, a preference Windows can override. Pinning is strict and can hurt performance. Real-time priority is not offered.	تستخدم خيارات أنوية المعالج ميزة CPU Sets، وهي تفضيل يمكن لـ Windows تجاوزه. أما التثبيت فصارم وقد يضر بالأداء. لا تتوفر أولوية الوقت الحقيقي.
+Saved rules	القواعد المحفوظة
+Pin {0}	تثبيت {0}
+Choose at least one core.	اختر نواة واحدة على الأقل.
+{0} pinned until it closes.	{0} مثبت حتى إغلاقه.
+No rules. Select a process above and choose Always apply.	لا توجد قواعد. حدد عملية أعلاه واختر التطبيق دائمًا.
+Currently lowered: {0}	المخفّضة حاليًا: {0}
+Nothing is lowered right now. System, audio, security and anti-cheat processes are never touched.	لا شيء مخفّض الآن. لا تُمس أبدًا عمليات النظام والصوت والأمان ومكافحة الغش.
+Network latency	زمن استجابة الشبكة
+Bufferbloat (uses data)	Bufferbloat (يستهلك بيانات)
+Background load	حمل الخلفية
+30 seconds	30 ثانية
+60 seconds	60 ثانية
+120 seconds	120 ثانية
+Trials per side	عدد المحاولات لكل جهة
+Test one change	اختبار تغيير واحد
+Measures, applies the change, measures again and compares. A result counts only when it is larger than normal variation. If things get worse, APEX offers to undo it.	يقيس ثم يطبق التغيير ثم يقيس مجددًا ويقارن. لا تُحتسب النتيجة إلا إذا كانت أكبر من التفاوت الطبيعي. إذا ساء الأداء، يعرض APEX التراجع.
+Measure now	القياس الآن
+Frame rate in a game	معدل الإطارات في لعبة
+Uses Intel's PresentMon, which listens to Windows graphics events. It does not touch the game. Start the game, play the same scene each time, and capture before and after a change.	يستخدم PresentMon من Intel الذي يستمع إلى أحداث الرسومات في Windows، ولا يمس اللعبة. شغّل اللعبة والعب المشهد نفسه كل مرة، والتقط قبل التغيير وبعده.
+Refresh list	تحديث القائمة
+Capture before	التقاط قبل
+Capture after	التقاط بعد
+No measurement yet.	لا توجد قياسات بعد.
+A benchmark is already running.	هناك قياس قيد التشغيل بالفعل.
+Finished at {0}.	انتهى في {0}.
+{0} {1}, varies {2}% over {3} trials	{0} {1}، التفاوت {2}% خلال {3} محاولات
+No measurable difference	لا فرق يمكن قياسه
+Choose a setting first.	اختر إعدادًا أولاً.
+{0} is already set to {1}.	{0} مضبوط بالفعل على {1}.
+Waiting for the change to settle	بانتظار استقرار التغيير
+The test did not finish, so the change was undone.	لم يكتمل الاختبار، لذا تم التراجع عن التغيير.
+Performance got worse	ساء الأداء
+{0} set to {1} made at least one result measurably worse. Undo it?	ضبط {0} على {1} جعل نتيجة واحدة على الأقل أسوأ بشكل ملموس. هل تريد التراجع؟
+Undo the change	التراجع عن التغيير
+No clear benefit	لا فائدة واضحة
+{0} set to {1} did not measurably improve anything. Undo it?	ضبط {0} على {1} لم يحسّن شيئًا بشكل ملموس. هل تريد التراجع؟
+Choose the game first.	اختر اللعبة أولاً.
+Capturing {0} seconds. Switch to the game now.	يجري الالتقاط لمدة {0} ثانية. انتقل إلى اللعبة الآن.
+Frame time	زمن الإطار
+{0} FPS over {1} frames	{0} FPS خلال {1} إطار
+1% low	أدنى 1%
+0.1% low	أدنى 0.1%
+{0} FPS (few frames; capture longer)	{0} FPS (إطارات قليلة، التقط مدة أطول)
+{0} ms average, {1} ms at the 99th percentile	المتوسط {0} ms، و{1} ms عند المئين 99
+{0}% of frames	{0}% من الإطارات
+1% low {0}	أدنى 1% {0}
+Average FPS	متوسط FPS
+Results you collect appear here.	تظهر هنا النتائج التي تجمعها.
+latest {0} {1}, {2} runs	الأحدث {0} {1}، مرات القياس {2}
+Start the game, then press Refresh list.	شغّل اللعبة ثم اضغط تحديث القائمة.
+This setting needs a restart, so compare it with Measure now before and after restarting.	يحتاج هذا الإعداد إلى إعادة تشغيل، لذا قارنه عبر القياس الآن قبل إعادة التشغيل وبعدها.
+Clean dark panels with history lines and a menu on the left.	لوحات داكنة أنيقة مع خطوط زمنية وقائمة على اليمين.
+Race car dials with needles and a red zone.	عدادات سيارات سباق بإبر ومنطقة حمراء.
+Glowing rings, bracketed panels and a slim icon menu.	حلقات متوهجة ولوحات بأقواس وقائمة أيقونات ضيقة.
+Fixed-width text, block bars and tabs along the top.	نص ثابت العرض وأشرطة مربعات وتبويبات في الأعلى.
+Studio Rack	رف الاستوديو
+Brushed metal, screws, LED meters and a menu on the right.	معدن مصقول وبراغٍ ومؤشرات LED وقائمة على اليسار.
+A bright theme with round cards and donut charts.	سمة فاتحة ببطاقات مستديرة ومخططات حلقية.
+Browser-style tabs on top, thick level bars and range charts.	تبويبات علوية كالمتصفح وأشرطة سميكة ومخططات مدى.
+Northern lights, liquid gauges and a floating dock at the bottom.	أضواء شمالية وعدادات سائلة وشريط عائم في الأسفل.
+Big tiles across the top and half-circle gauges, like a games console.	مربعات كبيرة في الأعلى وعدادات نصف دائرية كأجهزة الألعاب.
+White lines on drafting paper, rulers and an icon menu.	خطوط بيضاء على ورق رسم ومساطر وقائمة أيقونات.
+Frame benchmarks need a running game; start them from the Benchmarks page.	قياسات الإطارات تحتاج إلى لعبة قيد التشغيل، ابدأها من صفحة قياس الأداء.
+{0}, trial {1} of {2}	{0}، المحاولة {1} من {2}
+All cores	كل الأنوية
+CPU single-core	المعالج، نواة واحدة
+CPU all cores	المعالج، كل الأنوية
+Memory copy	نسخ الذاكرة
+Memory latency	زمن استجابة الذاكرة
+Drive {0} needs at least 2 GB free for this test.	يحتاج القرص {0} إلى مساحة حرة لا تقل عن 2 GB لهذا الاختبار.
+Could not create the test file.	تعذر إنشاء ملف الاختبار.
+Sequential write	كتابة متسلسلة
+Sequential read	قراءة متسلسلة
+Random 4K read	قراءة عشوائية 4K
+Disk {0} sequential read	القرص {0}، قراءة متسلسلة
+Disk {0} sequential write	القرص {0}، كتابة متسلسلة
+Disk {0} random 4K read latency	القرص {0}، زمن القراءة العشوائية 4K
+GPU compute	حوسبة بطاقة الرسومات
+Background load (leave the PC idle)	حمل الخلفية (اترك الجهاز خاملاً)
+Background CPU use	استخدام المعالج في الخلفية
+Network latency, trial {0} of {1}	زمن استجابة الشبكة، المحاولة {0} من {1}
+No replies: this network may block ping.	لا ردود: قد تمنع هذه الشبكة ping.
+Packet loss	فقدان الحزم
+Bufferbloat, trial {0} of {1}	Bufferbloat، المحاولة {0} من {1}
+Ping while downloading	Ping أثناء التنزيل
+The graphics driver reset during the test.	أُعيد ضبط برنامج تشغيل الرسومات أثناء الاختبار.
+{0} failed (0x{1}).	فشل {0} (0x{1}).
+Create device	إنشاء الجهاز
+The GPU needs DirectX feature level 11.0 for this test.	تحتاج بطاقة الرسومات إلى DirectX بمستوى ميزات 11.0 لهذا الاختبار.
+Compile shader	تصريف برنامج التظليل
+Create shader	إنشاء برنامج التظليل
+Create buffer	إنشاء المخزن المؤقت
+Create read-back buffer	إنشاء مخزن القراءة
+Create view	إنشاء العرض
+Create query	إنشاء الاستعلام
+GPU work	عمل بطاقة الرسومات
+Read results	قراءة النتائج
+Calculation error after {0} s. These clocks are not stable.	خطأ حسابي بعد {0} ثانية. هذه الترددات غير مستقرة.
+Stopped at {0} °C to protect the card.	توقف عند {0} °C لحماية البطاقة.
+{0} These clocks are not stable.	{0} هذه الترددات غير مستقرة.
+No errors in {0} passes.	لا أخطاء خلال {0} دورة.
+At least 3 trials on each side are needed.	يلزم 3 محاولات على الأقل لكل جهة.
+Both sides measured zero.	أعطت الجهتان صفرًا.
+The baseline was zero, so a percentage change is undefined.	القيمة الأساسية صفر، لذا لا معنى لنسبة التغيير.
+{0}% (95% range {1}% to {2}%)	{0}% (مدى 95% من {1}% إلى {2}%)
+Consistent but too small to matter: {0}.	ثابت لكنه أصغر من أن يهم: {0}.
+Within run-to-run variation: {0}.	ضمن التفاوت الطبيعي بين المحاولات: {0}.
+Runs vary too much to tell: {0}. Close other programs and run more trials.	التفاوت كبير جدًا للحكم: {0}. أغلق البرامج الأخرى وزد عدد المحاولات.
+Too few frames were captured. Make sure the game is running and drawing.	التُقطت إطارات قليلة جدًا. تأكد من أن اللعبة تعمل وتعرض الصورة.
+Not enough data.	لا توجد بيانات كافية.
+GPU-limited: lower resolution or GPU-heavy settings to gain frame rate. CPU tweaks will not help here.	بطاقة الرسومات هي الحد: خفّض الدقة أو الإعدادات الثقيلة عليها لزيادة معدل الإطارات. لن تفيد تعديلات المعالج هنا.
+CPU-limited (or frame-capped): the GPU waits for work. Lower CPU-heavy settings such as view distance and crowds.	المعالج هو الحد (أو يوجد حد للإطارات): بطاقة الرسومات تنتظر العمل. خفّض الإعدادات الثقيلة على المعالج مثل مدى الرؤية والحشود.
+Balanced: CPU and GPU are both close to their limit.	متوازن: المعالج وبطاقة الرسومات كلاهما قريب من حده.
+CPU & Power	المعالج والطاقة
+Scheduled tasks	المهام المجدولة
+Copilot & AI	Copilot والذكاء الاصطناعي
+Windows features	ميزات Windows
+Windows build {0} or later	إصدار Windows {0} أو أحدث
+Windows builds {0}-{1}	إصدارات Windows {0}-{1}
+Needs {0}; this PC runs {1}.	يحتاج إلى {0}، وهذا الجهاز يعمل بـ {1}.
+Conservative choices for everyday use.	خيارات متحفظة للاستخدام اليومي.
+Competitive Gaming	الألعاب التنافسية
+Steady frame times, a responsive foreground game and a quiet network.	أزمنة إطارات ثابتة ولعبة سريعة الاستجابة وشبكة هادئة.
+Maximum Performance	أقصى أداء
+Performance over power use, within normal thermal and hardware limits.	الأداء قبل توفير الطاقة، ضمن الحدود الحرارية والعتادية الطبيعية.
+Low Latency	زمن استجابة منخفض
+Settings that affect input, network and wake-up delay. Benchmark before and after.	إعدادات تؤثر في تأخر الإدخال والشبكة والاستيقاظ. قِس الأداء قبلها وبعدها.
+Low-End PC	جهاز ضعيف
+Reduces background work and desktop effects.	يقلل عمل الخلفية ومؤثرات سطح المكتب.
+Lower power use, heat and fan noise.	طاقة وحرارة وضجيج مراوح أقل.
+Everything in Maximum Performance plus settings whose benefit depends on your system.	كل ما في أقصى أداء مع إعدادات تعتمد فائدتها على جهازك.
+Includes medium-risk settings that may not help and can reduce performance in some games. Benchmark, and undo anything that does not improve.	يتضمن إعدادات متوسطة المخاطر قد لا تفيد وقد تخفض الأداء في بعض الألعاب. قِس الأداء وتراجع عن كل ما لا يحسّن.
+Network: Ethernet FPS	الشبكة: ألعاب التصويب عبر Ethernet
+Competitive preset for a wired connection.	إعداد تنافسي للاتصال السلكي.
+Network: Wi-Fi	الشبكة: Wi-Fi
+Keeps a wireless adapter awake and the link quiet.	يبقي المحوّل اللاسلكي مستيقظًا والوصلة هادئة.
+Network: Low bandwidth	الشبكة: اتصال بطيء
+Stops Windows from filling a slow line.	يمنع Windows من ملء خط بطيء.
+Network: General gaming	الشبكة: ألعاب عامة
+Safe defaults with peer uploads off.	إعدادات افتراضية آمنة مع إيقاف الرفع للأجهزة الأخرى.
+The file is empty.	الملف فارغ.
+This is not an APEX profile.	هذا ليس ملف APEX.
+This profile was made by a newer version of APEX.	أُنشئ هذا الملف بإصدار أحدث من APEX.
+The profile has no valid name.	لا يحمل الملف اسمًا صالحًا.
+Low memory	ذاكرة قليلة
+{0} GB installed	المثبت {0} GB
+Many current games recommend 16 GB. Adding memory helps more than any tweak here.	توصي ألعاب حديثة كثيرة بـ 16 GB. زيادة الذاكرة تفيد أكثر من أي تعديل هنا.
+Memory runs in single-channel mode	تعمل الذاكرة بقناة واحدة
+1 module in {0} slots ({1}, {2} MT/s)	قطعة واحدة في {0} فتحات ({1}، {2} MT/s)
+Add a matching second module. Dual channel doubles memory bandwidth, which raises frame rates in CPU-limited games more than any software tweak.	أضف قطعة ثانية مطابقة. القناة المزدوجة تضاعف عرض نطاق الذاكرة، وهذا يرفع معدل الإطارات في الألعاب المقيدة بالمعالج أكثر من أي تعديل برمجي.
+Memory runs below its rated speed	تعمل الذاكرة بأقل من سرعتها المقررة
+{0} of {1} MT/s	{0} من {1} MT/s
+Enable XMP or EXPO in the BIOS.	فعّل XMP أو EXPO من BIOS.
+Memory pressure	ضغط على الذاكرة
+{0} in use, {1} hard faults/s	المستخدم {0}، أخطاء الصفحات {1} في الثانية
+Close memory-heavy apps: {0}	أغلق التطبيقات الثقيلة على الذاكرة: {0}
+Close to the commit limit	قريب من حد الذاكرة الملتزَم بها
+{0} of commit used	استُخدم {0} من الحد
+Programs may fail to allocate memory. Set the page file to system managed.	قد تعجز البرامج عن حجز الذاكرة. اضبط ملف الصفحات على إدارة النظام.
+CPU clocks are being held down	ترددات المعالج مقيدة
+Firmware limited the CPU in {0} of {1} samples	قيّد البرنامج الثابت المعالج في {0} من {1} عينات
+Usually heat or a power limit. Clean the cooler, check its mounting and watch temperatures.	السبب عادة الحرارة أو حد الطاقة. نظّف المبرّد وتحقق من تثبيته وراقب الحرارة.
+GPU is limited by temperature	بطاقة الرسومات مقيدة بالحرارة
+Thermal limit active in {0} of {1} samples, peak {2} °C	الحد الحراري فعال في {0} من {1} عينات، والذروة {2} °C
+Improve case airflow or use a steeper fan curve.	حسّن تهوية الصندوق أو استخدم منحنى مروحة أكثر حدة.
+Video memory is nearly full	ذاكرة الرسومات شبه ممتلئة
+{0} of {1} GB	{0} من {1} GB
+Lower texture quality; overflowing VRAM causes stutter.	خفّض جودة الخامات، فتجاوز ذاكرة الرسومات يسبب التقطع.
+GPU is the current limit	بطاقة الرسومات هي الحد الحالي
+{0}% average load	متوسط الحمل {0}%
+Lower GPU-heavy settings for more frame rate. CPU tweaks will not help this workload.	خفّض الإعدادات الثقيلة على بطاقة الرسومات لمزيد من الإطارات. لن تفيد تعديلات المعالج هذا العمل.
+CPU is the current limit	المعالج هو الحد الحالي
+Busiest core {0}%, GPU {1}%	أكثر الأنوية انشغالاً {0}%، بطاقة الرسومات {1}%
+One thread is the bottleneck. Lower CPU-heavy settings such as view distance.	مسار واحد هو عنق الزجاجة. خفّض الإعدادات الثقيلة على المعالج مثل مدى الرؤية.
+Storage bottleneck	التخزين هو عنق الزجاجة
+{0}% active, {1} ms per operation	النشاط {0}%، {1} ms لكل عملية
+A drive is saturated. Move games and Windows to an SSD.	أحد الأقراص مشبع. انقل الألعاب وWindows إلى قرص SSD.
+{0} is off	{0} متوقف
+{0} exposes a {1} MB window	{0} تتيح نافذة {1} MB
+Intel says Arc cards need it for best performance.	تقول Intel إن بطاقات Arc تحتاجه لأفضل أداء.
+Enable 'Above 4G decoding' and 'Resizable BAR' in the BIOS if the board and card support them.{0}	فعّل 'Above 4G decoding' و'Resizable BAR' من BIOS إذا كانت اللوحة والبطاقة تدعمانهما.{0}
+No graphics driver is installed	لا يوجد برنامج تشغيل رسومات مثبت
+Windows uses its fallback driver ({0} card)	يستخدم Windows برنامج التشغيل الاحتياطي (بطاقة {0})
+Install the driver from {0}. Games run very slowly without it.	ثبّت برنامج التشغيل من {0}. تعمل الألعاب ببطء شديد بدونه.
+Display {0} is plugged into the mainboard	الشاشة {0} موصولة باللوحة الأم
+It runs from {0}, not {1}	تعمل من {0} وليس من {1}
+Move the cable to a port on the graphics card. Frames otherwise have to be copied between the two, which costs frame rate and latency.	انقل الكابل إلى منفذ على بطاقة الرسومات. وإلا فستُنسخ الإطارات بين الاثنتين، وهذا يكلف إطارات وزمن استجابة.
+Programs are using the graphics card	هناك برامج تستخدم بطاقة الرسومات
+Close them, or turn off their hardware acceleration, before playing. They take frame rate from the game.	أغلقها أو أوقف تسريع العتاد فيها قبل اللعب. فهي تأخذ من إطارات اللعبة.
+Memory Integrity is on	تكامل الذاكرة مفعّل
+Reported by Windows	حسب Windows
+It protects against malicious drivers, and Microsoft says it can lower game performance on some PCs. APEX never turns it off. The switch is in Windows Security, Device security, if you accept the risk.	يحمي من برامج التشغيل الخبيثة، وتقول Microsoft إنه قد يخفض أداء الألعاب على بعض الأجهزة. لا يوقفه APEX أبدًا. المفتاح في أمن Windows، أمان الجهاز، إن كنت تقبل المخاطرة.
+This CPU relies on core parking in games	يعتمد هذا المعالج على إيقاف الأنوية في الألعاب
+Use the Balanced plan, keep Game Mode and Xbox Game Bar on, and install AMD's chipset driver. Together they hold games on the faster chiplet.	استخدم الخطة المتوازنة، وأبقِ وضع الألعاب وXbox Game Bar مفعّلين، وثبّت برنامج شريحة AMD. فمعًا تُبقي الألعاب على الشريحة الأسرع.
+Graphics driver is old	برنامج تشغيل الرسومات قديم
+{0}: {1} from {2}	{0}: {1} بتاريخ {2}
+Get the current driver from {0}. Recent games often need it.	احصل على أحدث برنامج تشغيل من {0}. تحتاجه الألعاب الحديثة كثيرًا.
+Running on battery	يعمل على البطارية
+The charger is not connected	الشاحن غير موصول
+Laptops limit the CPU and graphics chip on battery. Plug in before playing or benchmarking.	تقيد الأجهزة المحمولة المعالج وشريحة الرسومات على البطارية. صل الشاحن قبل اللعب أو القياس.
+Power saver plan is active	خطة توفير الطاقة فعالة
+Switch to Balanced or a performance plan.	انتقل إلى الخطة المتوازنة أو خطة أداء.
+Connected over Wi-Fi	متصل عبر Wi-Fi
+(USB adapter)	(محوّل USB)
+This PC has an unused Ethernet port. A cable is the single best upgrade for steady ping.	في هذا الجهاز منفذ Ethernet غير مستخدم. الكابل أفضل ترقية للحصول على ping ثابت.
+A wired connection gives steadier ping.	الاتصال السلكي يعطي ping أكثر ثباتًا.
+Ethernet link is only 100 Mbit/s	سرعة وصلة Ethernet هي 100 Mbit/s فقط
+Check the cable: a damaged or Cat 5 cable often causes this.	افحص الكابل: يحدث هذا غالبًا بسبب كابل تالف أو من نوع Cat 5.
+Weak Wi-Fi signal	إشارة Wi-Fi ضعيفة
+Wi-Fi uses the 2.4 GHz band	يستخدم Wi-Fi نطاق 2.4 GHz
+{0}% signal, channel {1}, {2}	الإشارة {0}%، القناة {1}، {2}
+Unstable link to your router	وصلة غير مستقرة إلى الموجّه
+The problem is inside your home network. Use Ethernet or improve the Wi-Fi signal.	المشكلة داخل شبكتك المنزلية. استخدم Ethernet أو حسّن إشارة Wi-Fi.
+{0}% of {1} pings	{0}% من {1} ping
+Run the path analysis on the Network page to see where packets are lost.	شغّل تحليل المسار في صفحة الشبكة لمعرفة أين تضيع الحزم.
+Bufferbloat (grade {0})	Bufferbloat (الدرجة {0})
++{0} ms downloading, +{1} ms uploading	+{0} ms أثناء التنزيل، +{1} ms أثناء الرفع
+Drive reports a health problem	يبلّغ قرص عن مشكلة في صحته
+Back up this drive now and plan to replace it.	انسخ هذا القرص احتياطيًا الآن وخطط لاستبداله.
+Drive {0} is almost full	القرص {0} شبه ممتلئ
+{0}% free	المتاح {0}%
+SSDs slow down when nearly full. Use Storage to find large files.	تبطؤ أقراص SSD عندما تكاد تمتلئ. استخدم صفحة التخزين للعثور على الملفات الكبيرة.
+Windows runs from a hard disk	يعمل Windows من قرص صلب
+Moving Windows to an SSD is the biggest upgrade for this PC.	نقل Windows إلى SSD هو أكبر ترقية لهذا الجهاز.
+Display {0} is not at its highest refresh rate	الشاشة {0} ليست على أعلى معدل تحديث
+{0} Hz, {1} Hz available	{0} Hz، والمتاح {1} Hz
+A higher rate lowers latency and looks smoother. Change it on the GPU Tuning page.	المعدل الأعلى يقلل زمن الاستجابة ويبدو أكثر سلاسة. غيّره من صفحة ضبط بطاقة الرسومات.
+Many startup apps	تطبيقات بدء تشغيل كثيرة
+Turn off those you do not need right after signing in (Debloater, Startup).	أوقف ما لا تحتاجه فور تسجيل الدخول (إزالة التطبيقات، بدء التشغيل).
+Many processes are running	عمليات كثيرة قيد التشغيل
+Check the Process Manager for apps you do not need.	ابحث في مدير العمليات عن التطبيقات التي لا تحتاجها.
+Currently {0}	القيمة الحالية: {0}
+Recommended: {0}. {1}	الموصى به: {0}. {1}
+{0} conflicts with {1}	{0} يتعارض مع {1}
+Both are changed	كلاهما تغير
+Set one of them back to its default.	أعد أحدهما إلى قيمته الافتراضية.
+No problems found	لم يُعثر على مشكلات
+{0} settings checked	فُحص {0} من الإعدادات
+This PC is already configured well.	هذا الجهاز مضبوط جيدًا بالفعل.
+Custom: {0}	مخصص: {0}
+Could not read	تعذرت القراءة
+not set, Windows decides	غير مضبوط، يقرر Windows
+not set	غير مضبوط
+Already set; nothing changed.	مضبوط بالفعل، لم يتغير شيء.
+Unknown tweak.	إعداد غير معروف.
+'{0}' is not a valid option.	'{0}' ليس خيارًا صالحًا.
+Conflicts with '{0}'. Set that back to its default first.	يتعارض مع '{0}'. أعده إلى قيمته الافتراضية أولاً.
+Needs '{0}' set to '{1}' first.	يحتاج إلى ضبط '{0}' على '{1}' أولاً.
+Windows did not keep the new value.	لم يحتفظ Windows بالقيمة الجديدة.
+Set to {0}.	ضُبط على {0}.
+{0} The original value is in place.	{0} القيمة الأصلية في مكانها.
+{0} Undo also failed ({1}); use Backup & Recovery.	{0} فشل التراجع أيضًا ({1})، استخدم النسخ الاحتياطي والاستعادة.
+Nothing to roll back.	لا يوجد ما يُتراجع عنه.
+The device or setting is no longer present, so it cannot be restored now.	لم يعد الجهاز أو الإعداد موجودًا، لذا لا يمكن استعادته الآن.
+The original value did not read back.	لم تُقرأ القيمة الأصلية بعد استعادتها.
+Original value restored.	تمت استعادة القيمة الأصلية.
+Rollback failed: {0}	فشل التراجع: {0}
+Seen by Windows	رصده Windows
+Steam or Epic	Steam أو Epic
+The game has no program file.	ليس للعبة ملف تشغيل.
+Game process	عملية اللعبة
+GPU profile: {0}	ملف بطاقة الرسومات: {0}
+Wi-Fi: no connected adapter could pause scanning.	Wi-Fi: لم يستطع أي محوّل متصل إيقاف البحث مؤقتًا.
+Download limit: {0}	حد التنزيل: {0}
+GPU reset: {0}	إعادة ضبط بطاقة الرسومات: {0}
+{0} closed; settings restored	أُغلقت {0}، وتمت استعادة الإعدادات
+Process list failed (0x{0}).	فشلت قراءة قائمة العمليات (0x{0}).
+No change	بدون تغيير
+All cores (recommended)	كل الأنوية (موصى به)
+Performance cores	أنوية الأداء
+Efficiency cores	أنوية الكفاءة
+Cores with the largest cache	الأنوية ذات أكبر ذاكرة مخبئية
+Lowered {0} ({1}% CPU in the background)	خُفضت أولوية {0} ({1}% من المعالج في الخلفية)
+Restored {0}	استُعيد {0}
+Power management mode	وضع إدارة الطاقة
+'Prefer maximum' holds high clocks while the game runs. Raises idle power inside menus.	يبقي 'تفضيل أقصى أداء' الترددات مرتفعة أثناء تشغيل اللعبة. ويزيد استهلاك الطاقة داخل القوائم.
+Optimal power	الطاقة المثلى
+Prefer maximum performance	تفضيل أقصى أداء
+Maximum frame rate	أقصى معدل إطارات
+Driver frame limiter. A cap slightly below your refresh rate keeps G-SYNC active and lowers latency when GPU-limited.	محدد الإطارات في برنامج التشغيل. حد أقل قليلاً من معدل تحديث شاشتك يبقي G-SYNC فعالاً ويقلل زمن الاستجابة عندما تكون بطاقة الرسومات هي الحد.
+Maximum pre-rendered frames	أقصى عدد إطارات مجهزة مسبقًا
+Frames the CPU may queue ahead in DirectX 11 and older. 1 lowers latency when the GPU is the limit; can cost a few frames. NVIDIA Reflex in a game works better, so prefer it where offered.	عدد الإطارات التي يمكن للمعالج تجهيزها مسبقًا في DirectX 11 وما قبله. القيمة 1 تقلل زمن الاستجابة عندما تكون بطاقة الرسومات هي الحد، وقد تكلف بضعة إطارات. ميزة NVIDIA Reflex داخل اللعبة أفضل، ففضّلها حيث تتوفر.
+Application controlled	يتحكم به التطبيق
+Preferred refresh rate	معدل التحديث المفضل
+'Highest available' makes full-screen games use the display's top rate even when they ask for a lower one.	'أعلى معدل متاح' يجعل ألعاب ملء الشاشة تستخدم أعلى معدل للشاشة حتى إن طلبت معدلاً أقل.
+Highest available	أعلى معدل متاح
+Vertical sync	المزامنة العمودية
+Overrides the game's V-Sync setting.	يتجاوز إعداد V-Sync في اللعبة.
+Texture filtering quality	جودة ترشيح الخامات
+Lower quality saves a little GPU time.	الجودة الأقل توفر قليلاً من وقت بطاقة الرسومات.
+High quality	جودة عالية
+High performance	أداء عالٍ
+Anisotropic sample optimization	تحسين عينات الترشيح متباين الخواص
+Takes fewer texture samples when anisotropic filtering is on. A small gain when the GPU is the limit; distant textures may shimmer.	يأخذ عينات خامات أقل عند تفعيل الترشيح متباين الخواص. مكسب بسيط عندما تكون بطاقة الرسومات هي الحد، وقد تلمع الخامات البعيدة.
+Threaded optimization	التحسين متعدد المسارات
+Spreads driver work over CPU cores in OpenGL games. Automatic suits almost every game.	يوزع عمل برنامج التشغيل على أنوية المعالج في ألعاب OpenGL. الوضع التلقائي يناسب معظم الألعاب.
+Shader cache size	حجم ذاكرة التظليل المخبئية
+Larger caches keep more compiled shaders and reduce repeat stutter. Applies to the base profile.	تحتفظ الذاكرة الأكبر ببرامج تظليل جاهزة أكثر وتقلل التقطع المتكرر. ينطبق على الملف الأساسي.
+Driver default	افتراضي برنامج التشغيل
+This NVIDIA driver does not provide the profile API.	لا يوفر برنامج تشغيل NVIDIA هذا واجهة الملفات.
+{0}: administrator rights are needed.	{0}: يلزم توفر صلاحيات المسؤول.
+{0} failed (NVAPI {1}).	فشل {0} (NVAPI {1}).
+NVAPI start	بدء NVAPI
+Open profile session	فتح جلسة الملفات
+Load profiles	تحميل الملفات
+Base profile	الملف الأساسي
+Not a valid executable name.	اسم ملف تنفيذي غير صالح.
+Unknown driver setting.	إعداد غير معروف في برنامج التشغيل.
+Value not offered for this setting.	القيمة غير متاحة لهذا الإعداد.
+Reset setting	إعادة الإعداد
+Change setting	تغيير الإعداد
+Save profiles	حفظ الملفات
+Create profile	إنشاء ملف
+Add application	إضافة تطبيق
+{0} control is not available.	التحكم في {0} غير متاح.
+{0} must be between {1} and {2}.	يجب أن تكون قيمة {0} بين {1} و{2}.
+Core offset	إزاحة النواة
+Memory offset	إزاحة الذاكرة
+Clock cap	حد التردد
+Use 2 to 10 points.	استخدم من 2 إلى 10 نقاط.
+Speeds must be {0}-{1}% and temperatures 0-100 °C.	يجب أن تكون السرعات {0}-{1}% والحرارة 0-100 °C.
+Each point needs a higher temperature and at least the same speed as the one before.	كل نقطة تحتاج إلى حرارة أعلى وسرعة لا تقل عن النقطة السابقة.
+The curve must reach at least 70% by 85 °C.	يجب أن يصل المنحنى إلى 70% على الأقل عند 85 °C.
+The driver reports: {0}.	يبلّغ برنامج التشغيل: {0}.
+This driver version does not provide the function. Update the NVIDIA driver.	لا يوفر إصدار برنامج التشغيل هذا الوظيفة. حدّث برنامج تشغيل NVIDIA.
+The driver does not report controllable fans.	لا يبلّغ برنامج التشغيل عن مراوح يمكن التحكم بها.
+NVIDIA has no public API for editing individual voltage/frequency points. Use a clock cap with a positive core offset instead: the card then runs that clock at a lower voltage.	لا توفر NVIDIA واجهة عامة لتعديل نقاط الجهد والتردد منفردة. استخدم بدلاً من ذلك حدًا للتردد مع إزاحة موجبة للنواة، فتعمل البطاقة بذلك التردد بجهد أقل.
+NVIDIA has no public API for direct voltage control.	لا توفر NVIDIA واجهة عامة للتحكم المباشر في الجهد.
+This card's memory temperature is not available through public NVIDIA APIs.	حرارة ذاكرة هذه البطاقة غير متاحة عبر واجهات NVIDIA العامة.
+Gen {0} x{1} (max Gen {2} x{3})	Gen {0} x{1} (الأقصى Gen {2} x{3})
+Thermal (hardware)	حراري (عتادي)
+Power brake	كبح الطاقة
+Hardware slowdown	إبطاء عتادي
+Clock setting	إعداد التردد
+Fan speed	سرعة المروحة
+Automatic fan	مروحة تلقائية
+Performance counters are not available.	عدادات الأداء غير متاحة.
+The display is not connected.	الشاشة غير متصلة.
+The graphics driver does not accept {0} Hz at this resolution.	لا يقبل برنامج تشغيل الرسومات {0} Hz بهذه الدقة.
+Windows could not change the refresh rate ({0}).	لم يستطع Windows تغيير معدل التحديث ({0}).
+Plan not found.	الخطة غير موجودة.
+APEX only deletes power plans it created.	لا يحذف APEX إلا خطط الطاقة التي أنشأها.
+Switch to another plan first.	انتقل إلى خطة أخرى أولاً.
+Priority class not allowed.	فئة الأولوية غير مسموحة.
+Windows refused to clear the standby list (0x{0}).	رفض Windows تفريغ قائمة الاستعداد (0x{0}).
+Latency stays steady under load. No action needed.	يبقى زمن الاستجابة ثابتًا تحت الحمل. لا حاجة إلى إجراء.
+Latency rises when the connection is busy (bufferbloat). Windows settings cannot fix this. Enable SQM on your router with CAKE or FQ-CoDel, and set its limits to about 90% of the speeds measured here.	يرتفع زمن الاستجابة عند انشغال الاتصال (Bufferbloat). لا تستطيع إعدادات Windows إصلاح ذلك. فعّل SQM في الموجّه مع CAKE أو FQ-CoDel، واضبط حدوده على نحو 90% من السرعات المقاسة هنا.
+{0} does not answer ping. Try another server.	{0} لا يرد على ping. جرّب خادمًا آخر.
+The unstable part is between this PC and your router. Use Ethernet, or move closer to the router and prefer 5 GHz.	الجزء غير المستقر بين هذا الجهاز والموجّه. استخدم Ethernet، أو اقترب من الموجّه وفضّل نطاق 5 GHz.
+Delay or loss starts at your internet provider's first hop. Tweaks on this PC cannot fix that; contact the provider with these numbers.	يبدأ التأخير أو الفقدان عند أول نقطة لدى مزوّد الإنترنت. لا تستطيع تعديلات هذا الجهاز إصلاح ذلك، تواصل مع المزوّد وأعطه هذه الأرقام.
+Your local network is clean; packets are being lost further along the route.	شبكتك المحلية سليمة، والحزم تضيع في مكان أبعد على المسار.
+Your local network is clean. Most of the delay is distance or routing to the server: choose a closer region.	شبكتك المحلية سليمة. معظم التأخير بسبب المسافة أو التوجيه إلى الخادم: اختر منطقة أقرب.
+No problem found on this path.	لم يُعثر على مشكلة في هذا المسار.
+Enter a host name or IP address.	أدخل اسم مضيف أو عنوان IP.
+That name has no address.	لا يوجد عنوان لهذا الاسم.
+Measuring idle latency	جارٍ قياس زمن الاستجابة في الخمول
+Measuring latency while downloading	جارٍ قياس زمن الاستجابة أثناء التنزيل
+Measuring latency while uploading	جارٍ قياس زمن الاستجابة أثناء الرفع
+no data	لا بيانات
+The speed-test server could not be reached: {0}	تعذر الوصول إلى خادم اختبار السرعة: {0}
+US East (Virginia)	شرق أمريكا (فرجينيا)
+US East (Ohio)	شرق أمريكا (أوهايو)
+US West (Oregon)	غرب أمريكا (أوريغون)
+US West (California)	غرب أمريكا (كاليفورنيا)
+Cape Town	كيب تاون
+Hong Kong	هونغ كونغ
+Administrator rights are needed.	يلزم توفر صلاحيات المسؤول.
+Weak signal. Move closer to the router or use Ethernet.	إشارة ضعيفة. اقترب من الموجّه أو استخدم Ethernet.
+You are on 2.4 GHz, which is slower and shared with neighbours and Bluetooth. Use 5 or 6 GHz for gaming if your router offers it.	أنت على نطاق 2.4 GHz، وهو أبطأ ومشترك مع الجيران وBluetooth. استخدم 5 أو 6 GHz للألعاب إذا كان الموجّه يوفره.
+{0} networks share this channel. Pick a quieter one in your router.	عدد الشبكات التي تشترك في هذه القناة: {0}. اختر قناة أهدأ من إعدادات الموجّه.
+Good Wi-Fi link. Ethernet still gives the steadiest latency.	وصلة Wi-Fi جيدة. ومع ذلك تعطي Ethernet أثبت زمن استجابة.
+Windows needs location permission before apps can read Wi-Fi details (Settings > Privacy & security > Location).	يحتاج Windows إلى إذن الموقع قبل أن تقرأ التطبيقات تفاصيل Wi-Fi (الإعدادات > الخصوصية والأمان > الموقع).
+Wi-Fi details are not available (code {0}).	تفاصيل Wi-Fi غير متاحة (الرمز {0}).
+Apex.Broker.exe is missing from the APEX folder.	الملف Apex.Broker.exe مفقود من مجلد APEX.
+Administrator permission was declined, so nothing was changed.	رُفض إذن المسؤول، لذا لم يتغير شيء.
+The APEX broker did not start.	لم يبدأ مساعد APEX.
+An unexpected process answered instead of the APEX broker.	ردت عملية غير متوقعة بدلاً من مساعد APEX.
+The APEX broker closed.	أُغلق مساعد APEX.
+Missing arguments.	معطيات ناقصة.
+No option.	لا يوجد خيار.
+The countdown already ended and the settings were reverted.	انتهى العد التنازلي وتم التراجع عن الإعدادات.
+Unknown operation '{0}'.	عملية غير معروفة '{0}'.
+GPU tuning needs an NVIDIA card and driver.	يحتاج ضبط بطاقة الرسومات إلى بطاقة NVIDIA وبرنامج تشغيلها.
+Fan speed must be {0}-{1}%.	يجب أن تكون سرعة المروحة {0}-{1}%.
+No curve.	لا يوجد منحنى.
+Unknown fan mode.	وضع مروحة غير معروف.
+not confirmed in time	لم يُؤكد في الوقت المحدد
+Capture length must be 3-300 seconds.	يجب أن تكون مدة الالتقاط بين 3 و300 ثانية.
+PresentMon does not match the version shipped with APEX.	PresentMon لا يطابق النسخة المرفقة مع APEX.
+PresentMon did not finish.	لم يكتمل PresentMon.
+Bandwidth or DSCP value out of range.	قيمة عرض النطاق أو DSCP خارج المدى.
+Nothing to set.	لا يوجد ما يُضبط.
+Not a drive letter.	ليس حرف قرص.
+Drive not found.	القرص غير موجود.
+TRIM only applies to SSDs.	ينطبق TRIM على أقراص SSD فقط.
+System Restore is turned off on this PC.	استعادة النظام متوقفة على هذا الجهاز.
+Windows did not create a restore point (code {0}).	لم ينشئ Windows نقطة استعادة (الرمز {0}).
+APEX closed before confirming	أُغلق APEX قبل التأكيد
+Could not start {0}.	تعذر تشغيل {0}.
+{0} did not finish in {1} s.	لم يكتمل {0} خلال {1} ثانية.
+{0} failed ({1}): {2}	فشل {0} ({1}): {2}
+PowerShell did not finish in time.	لم يكتمل PowerShell في الوقت المحدد.
+Saved state has the wrong number of values.	عدد القيم في الحالة المحفوظة غير صحيح.
+Saved state is not valid for {0}.	الحالة المحفوظة غير صالحة لـ {0}.
+'{0}' is not an option.	'{0}' ليس خيارًا.
+This setting does not exist on this PC.	هذا الإعداد غير موجود على هذا الجهاز.
+Unsupported registry value type.	نوع قيمة سجل غير مدعوم.
+The active power plan does not expose this setting on this PC.	لا تتيح خطة الطاقة الفعالة هذا الإعداد على هذا الجهاز.
+The power setting could not be read.	تعذرت قراءة إعداد الطاقة.
+This service is not installed.	هذه الخدمة غير مثبتة.
+Service not found.	الخدمة غير موجودة.
+Service is not on the allowlist.	الخدمة ليست في القائمة المسموحة.
+Only administrators can read this task.	لا يستطيع قراءة هذه المهمة إلا المسؤولون.
+This task does not exist on this PC.	هذه المهمة غير موجودة على هذا الجهاز.
+This PC does not support hibernation.	لا يدعم هذا الجهاز الإسبات.
+The congestion provider could not be read.	تعذرت قراءة مزود التحكم بالازدحام.
+The adapter driver does not expose this property.	لا يتيح برنامج تشغيل المحوّل هذه الخاصية.
+Adapter property not found.	خاصية المحوّل غير موجودة.
+Adapter not found.	المحوّل غير موجود.
+Windows refused the DNS change (code {0}).	رفض Windows تغيير DNS (الرمز {0}).
+The adapter is disconnected.	المحوّل غير متصل.
+The adapter has no IPv4 configuration.	لا يوجد تكوين IPv4 للمحوّل.
+This feature is not part of this Windows edition.	هذه الميزة ليست جزءًا من إصدار Windows هذا.
+Windows only lets administrators read this setting. Start APEX as administrator to manage it.	لا يسمح Windows بقراءة هذا الإعداد إلا للمسؤولين. شغّل APEX كمسؤول لإدارته.
+Preinstalled third-party app	تطبيق مثبت مسبقًا من جهة أخرى
+Optional Microsoft app	تطبيق Microsoft اختياري
+Manufacturer app	تطبيق الشركة المصنّعة
+Microsoft News	أخبار Microsoft
+Get Help	الحصول على المساعدة
+Some Windows troubleshooters open in this app and will not start.	تُفتح بعض أدوات استكشاف الأخطاء في هذا التطبيق ولن تعمل بدونه.
+Installed Office programs keep working.	تستمر برامج Office المثبتة في العمل.
+Feedback Hub	مركز الملاحظات
+You cannot send feedback to Microsoft.	لا يمكنك إرسال ملاحظات إلى Microsoft.
+Windows Maps	خرائط Windows
+Links to maps open in the browser.	تُفتح روابط الخرائط في المتصفح.
+Movies & TV	الأفلام والتلفزيون
+Purchased videos need this app.	تحتاج مقاطع الفيديو المشتراة إلى هذا التطبيق.
+Media Player	مشغل الوسائط
+Audio and video files need another player.	تحتاج ملفات الصوت والفيديو إلى مشغل آخر.
+Desktop flows stop working.	تتوقف التدفقات على سطح المكتب.
+Tasks stay in your Microsoft account.	تبقى المهام في حساب Microsoft لديك.
+Projects stored only on this PC may be lost.	قد تُفقد المشاريع المحفوظة على هذا الجهاز فقط.
+Mixed Reality Portal	بوابة الواقع المختلط
+Windows Mixed Reality headsets stop working.	تتوقف نظارات Windows Mixed Reality عن العمل.
+Quick Assist	المساعدة السريعة
+Remote help from friends or support is not available.	لا تتوفر المساعدة عن بعد من الأصدقاء أو الدعم.
+Family limits cannot be managed on this PC.	لا يمكن إدارة حدود العائلة على هذا الجهاز.
+Outlook (new)	Outlook (الجديد)
+Mail and calendar need another app.	يحتاج البريد والتقويم إلى تطبيق آخر.
+Mail and Calendar (old)	البريد والتقويم (القديم)
+Teams meetings open in the browser.	تُفتح اجتماعات Teams في المتصفح.
+Phone Link	الربط بالهاتف
+Your phone no longer syncs with this PC.	لا يعود هاتفك يتزامن مع هذا الجهاز.
+The Copilot app is gone. The website still works.	يختفي تطبيق Copilot. ويبقى الموقع يعمل.
+Copilot provider (old)	مزود Copilot (القديم)
+Bing web search	بحث الويب من Bing
+Windows Search shows only results from this PC.	يعرض بحث Windows نتائج هذا الجهاز فقط.
+Microsoft 365 companions	مرافقات Microsoft 365
+The People, Files and Calendar taskbar apps are gone.	تختفي تطبيقات الأشخاص والملفات والتقويم من شريط المهام.
+None. Microsoft has ended this app.	لا شيء. أنهت Microsoft هذا التطبيق.
+MSN news for Widgets	أخبار MSN للأدوات
+Widgets no longer shows news.	لا تعرض الأدوات الأخبار بعد ذلك.
+MSN Sports	MSN الرياضة
+MSN Money	MSN المال
+3D model files need another app.	تحتاج ملفات النماذج ثلاثية الأبعاد إلى تطبيق آخر.
+The normal Paint app stays.	يبقى تطبيق Paint العادي.
+Mobile Plans	خطط الهاتف المحمول
+None on PCs without a SIM card.	لا شيء على الأجهزة التي لا تحوي شريحة SIM.
+Network Speed Test	اختبار سرعة الشبكة
+OneNote for Windows 10	OneNote لـ Windows 10
+Notebooks that are not synced are lost.	تُفقد دفاتر الملاحظات غير المتزامنة.
+Boards stay in your Microsoft account.	تبقى اللوحات في حساب Microsoft لديك.
+Teams (old, personal)	Teams (القديم، الشخصي)
+Cross Device Experience	تجربة عبر الأجهزة
+Your phone no longer appears in File Explorer or as a webcam.	لا يعود هاتفك يظهر في مستكشف الملفات أو ككاميرا ويب.
+No Edge browser inside Game Bar.	لا يتوفر متصفح Edge داخل Game Bar.
+Watch in the browser instead.	شاهد في المتصفح بدلاً من ذلك.
+Downloaded songs are lost.	تُفقد الأغاني المنزّلة.
+Downloaded videos are lost.	تُفقد مقاطع الفيديو المنزّلة.
+Use the browser instead.	استخدم المتصفح بدلاً من ذلك.
+No alarms, timers or focus sessions.	لا منبهات أو مؤقتات أو جلسات تركيز.
+Sound Recorder	مسجل الصوت
+No built-in audio recorder.	لا يوجد مسجل صوت مدمج.
+No built-in camera app; other apps still use the camera.	لا يوجد تطبيق كاميرا مدمج، وتستمر التطبيقات الأخرى في استخدام الكاميرا.
+Sticky Notes	الملاحظات اللاصقة
+Notes that are not synced are lost.	تُفقد الملاحظات غير المتزامنة.
+No Win+G overlay or captures. On AMD X3D CPUs with two CCDs, games may run on the wrong cores. Some games show an 'ms-gamingoverlay' message.	لا نافذة Win+G ولا التقاط. على معالجات AMD X3D ذات شريحتي CCD قد تعمل الألعاب على الأنوية الخطأ. وتعرض بعض الألعاب رسالة 'ms-gamingoverlay'.
+Lenovo driver updates and battery settings are not available.	لا تتوفر تحديثات برامج تشغيل Lenovo وإعدادات البطارية.
+Dell promotions	عروض Dell
+This package is not on the removal list.	هذه الحزمة ليست في قائمة الإزالة.
+Registry (you)	السجل (أنت)
+Registry (all users)	السجل (كل المستخدمين)
+Registry (all users, 32-bit)	السجل (كل المستخدمين، 32-bit)
+Startup folder (all users)	مجلد بدء التشغيل (كل المستخدمين)
+Startup folder	مجلد بدء التشغيل
+This entry applies to all users. Change it in Task Manager > Startup apps.	ينطبق هذا الإدخال على كل المستخدمين. غيّره من مدير المهام > تطبيقات بدء التشغيل.
+Temporary files	الملفات المؤقتة
+Your Temp folder. Files changed in the last 24 hours are kept.	مجلد Temp الخاص بك. يُحتفظ بالملفات التي تغيرت خلال آخر 24 ساعة.
+Crash dumps	ملفات الأعطال
+Memory dumps from crashed apps. Keep them if you are troubleshooting.	نسخ ذاكرة من التطبيقات التي تعطلت. احتفظ بها إذا كنت تبحث عن سبب مشكلة.
+DirectX shader cache	ذاكرة تظليل DirectX المخبئية
+Rebuilt automatically. Games may stutter the first time after clearing.	يُعاد بناؤها تلقائيًا. قد تتقطع الألعاب في المرة الأولى بعد التفريغ.
+NVIDIA shader cache	ذاكرة تظليل NVIDIA المخبئية
+Clear only to fix shader corruption or after a driver change. Games stutter until it is rebuilt.	فرّغها فقط لإصلاح تلف التظليل أو بعد تغيير برنامج التشغيل. تتقطع الألعاب حتى يُعاد بناؤها.
+AMD shader cache	ذاكرة تظليل AMD المخبئية
+Clear only to fix shader corruption or after a driver change.	فرّغها فقط لإصلاح تلف التظليل أو بعد تغيير برنامج التشغيل.
+Game Mode	وضع اللعبة
+Lets Windows give the foreground game scheduling preference and hold back Windows Update driver installs and restart prompts while you play.	يتيح لـ Windows تفضيل اللعبة التي أمامك في الجدولة، وتأجيل تثبيت برامج التشغيل من Windows Update ورسائل إعادة التشغيل أثناء اللعب.
+Small. Mostly steadier frame times when something is busy in the background.	بسيط. غالبًا أزمنة إطارات أثبت عندما ينشغل شيء في الخلفية.
+Background game recording	تسجيل الألعاب في الخلفية
+The Xbox Game Bar 'record what happened' feature encodes video continuously while a game runs.	ميزة 'تسجيل ما حدث' في Xbox Game Bar ترمّز الفيديو باستمرار أثناء تشغيل اللعبة.
+Frees video-encoder time, memory bandwidth and disk writes, but only if recording was on.	يحرر وقت مرمّز الفيديو وعرض نطاق الذاكرة والكتابة على القرص، لكن فقط إذا كان التسجيل مفعّلاً.
+Game capture (all users)	التقاط الألعاب (كل المستخدمين)
+Policy that turns off Windows game recording and broadcasting for everyone on this PC. Game Bar clips stop working.	سياسة توقف تسجيل الألعاب وبثها في Windows لكل من يستخدم هذا الجهاز. تتوقف مقاطع Game Bar.
+None if you never record; removes the capture path entirely.	لا شيء إن كنت لا تسجل أبدًا، ويزيل مسار الالتقاط كليًا.
+Turning off background recording is normally enough.	إيقاف التسجيل في الخلفية يكفي عادة.
+Hardware-accelerated GPU scheduling	جدولة بطاقة الرسومات بتسريع العتاد
+Moves most GPU scheduling from the CPU to a processor on the graphics card. Needs WDDM 2.7 drivers. DLSS Frame Generation requires it.	ينقل معظم جدولة بطاقة الرسومات من المعالج إلى معالج داخل البطاقة. يحتاج إلى برامج تشغيل WDDM 2.7. ويتطلبه DLSS Frame Generation.
+Usually within measurement noise; can help when the CPU is the limit. Uses a little more VRAM.	عادة ضمن هامش القياس، وقد يفيد عندما يكون المعالج هو الحد. يستخدم ذاكرة رسومات أكثر قليلاً.
+GPU and driver that support HAGS	بطاقة رسومات وبرنامج تشغيل يدعمان HAGS
+No supported GPU found.	لم يُعثر على بطاقة رسومات مدعومة.
+This graphics card or its driver does not support it.	بطاقة الرسومات هذه أو برنامج تشغيلها لا يدعمه.
+Optimizations for windowed games	تحسينات للألعاب في نافذة
+Upgrades DirectX 10/11 games in a window or borderless window from the legacy blt model to the flip presentation model.	يحدّث ألعاب DirectX 10/11 التي تعمل في نافذة أو نافذة بلا حدود من نموذج العرض القديم blt إلى نموذج flip.
+Can remove about a frame of latency in borderless DX10/11 games. No effect on DX12 or exclusive fullscreen.	قد يزيل نحو إطار واحد من زمن الاستجابة في ألعاب DX10/11 بلا حدود. لا أثر على DX12 أو ملء الشاشة الحصري.
+Multimedia scheduler CPU reserve	حصة المعالج المحجوزة لمجدول الوسائط
+Share of CPU time the Multimedia Class Scheduler guarantees to low-priority work. Documented values round up to 10; anything under 10 is treated as 20.	حصة وقت المعالج التي يضمنها Multimedia Class Scheduler للعمل منخفض الأولوية. تُقرّب القيم الموثقة إلى 10 صعودًا، وما دون 10 يُعامل كأنه 20.
+Only affects threads registered with MMCSS, and only when the CPU is saturated. Often no measurable difference.	يؤثر فقط في المسارات المسجلة لدى MMCSS، وفقط عند تشبع المعالج. غالبًا لا فرق يمكن قياسه.
+Try 10 and benchmark a CPU-limited game.	جرّب 10 وقِس لعبة مقيدة بالمعالج.
+20% (default)	20% (افتراضي)
+Processor scheduling	جدولة المعالج
+The Performance Options choice between favouring the foreground program (short, variable time slices) and background services (long, fixed slices).	خيار الأداء بين تفضيل البرنامج الأمامي (شرائح زمنية قصيرة متغيرة) وخدمات الخلفية (شرائح طويلة ثابتة).
+'Programs' is already the desktop default. Matters only if something changed it.	'البرامج' هو الافتراضي أصلاً على سطح المكتب. لا يهم إلا إذا غيّره شيء.
+Background services	خدمات الخلفية
+Window animations	حركات النوافذ
+Animations inside windows and when minimizing or maximizing, set through SystemParametersInfo.	الحركات داخل النوافذ وعند تصغيرها أو تكبيرها، وتُضبط عبر SystemParametersInfo.
+The desktop feels quicker. No effect on game frame rates.	يبدو سطح المكتب أسرع. لا أثر على معدل إطارات الألعاب.
+Personal preference; turn off on low-end PCs.	تفضيل شخصي، أوقفه على الأجهزة الضعيفة.
+Transparency effects	تأثيرات الشفافية
+Acrylic and Mica blur on the taskbar, Start and app windows.	ضبابية Acrylic وMica على شريط المهام وقائمة ابدأ ونوافذ التطبيقات.
+Saves a little GPU time on the desktop; useful on integrated graphics.	يوفر قليلاً من وقت بطاقة الرسومات على سطح المكتب، ومفيد مع الرسومات المدمجة.
+Personal preference; turn off on integrated graphics.	تفضيل شخصي، أوقفه مع الرسومات المدمجة.
+Store apps in the background	تطبيقات المتجر في الخلفية
+Policy that stops Microsoft Store apps from running when you are not using them. Mail, alarms and chat apps will not notify you.	سياسة تمنع تطبيقات Microsoft Store من العمل عندما لا تستخدمها. لن تنبهك تطبيقات البريد والمنبهات والدردشة.
+Lower background memory and CPU use, depending on which Store apps you have.	استخدام أقل للذاكرة والمعالج في الخلفية، حسب تطبيقات المتجر لديك.
+Block on low-memory PCs if you do not rely on Store app notifications.	احظرها على الأجهزة قليلة الذاكرة إن كنت لا تعتمد على إشعارات تطبيقات المتجر.
+User decides	يقرر المستخدم
+Policy that removes the Widgets board, which keeps several WebView2 processes in memory.	سياسة تزيل لوحة الأدوات التي تبقي عدة عمليات WebView2 في الذاكرة.
+Typically frees a few hundred MB if you had Widgets loaded.	يحرر عادة بضع مئات من MB إن كانت الأدوات محمّلة.
+Block if you do not use Widgets.	احظرها إن كنت لا تستخدم الأدوات.
+Delivery Optimization sharing	مشاركة تحسين التسليم
+Controls whether this PC uploads Windows updates to other computers. 'Microsoft only' disables peer sharing; updates still install normally.	يحدد هل يرفع هذا الجهاز تحديثات Windows إلى أجهزة أخرى. 'Microsoft فقط' يوقف المشاركة مع الأجهزة، وتستمر التحديثات بالتثبيت عاديًا.
+Prevents surprise uploads, which cause bufferbloat on slow uplinks.	يمنع عمليات رفع مفاجئة تسبب Bufferbloat على الخطوط البطيئة.
+Microsoft only	Microsoft فقط
+Local network peers	أجهزة الشبكة المحلية
+Update download limit (background)	حد تنزيل التحديثات (في الخلفية)
+Caps how much of your bandwidth background update and Store downloads may use.	يحد مقدار عرض النطاق الذي تستخدمه تنزيلات التحديثات والمتجر في الخلفية.
+Keeps ping steady while updates download. Updates take longer.	يبقي ping ثابتًا أثناء تنزيل التحديثات. تستغرق التحديثات وقتًا أطول.
+Storage Sense	مستشعر التخزين
+Policy for the built-in cleaner that removes temporary files and old Recycle Bin items.	سياسة للمنظف المدمج الذي يزيل الملفات المؤقتة وعناصر سلة المحذوفات القديمة.
+Keeps free space available. No direct speed effect unless the drive is nearly full.	يحافظ على مساحة حرة. لا أثر مباشر على السرعة إلا إذا كان القرص شبه ممتلئ.
+Always on	مفعّل دائمًا
+Always off	متوقف دائمًا
+SSD TRIM	TRIM لأقراص SSD
+Tells SSDs which blocks are free so the drive can erase them in advance.	يخبر أقراص SSD بالكتل الحرة لتمسحها مسبقًا.
+Preserves SSD write speed and lifespan. Should always be on.	يحافظ على سرعة الكتابة وعمر SSD. يجب أن يكون مفعّلاً دائمًا.
+No SSD found.	لم يُعثر على SSD.
+NTFS last-access timestamps	طوابع آخر وصول في NTFS
+Whether reading a file also writes a new 'last accessed' time. 'System managed' turns updates off on larger system drives.	هل تكتب قراءة الملف وقت 'آخر وصول' جديدًا. 'إدارة النظام' توقف التحديثات على أقراص النظام الأكبر.
+Fewer small metadata writes, mainly visible on hard disks. Some backup tools rely on it.	عمليات كتابة صغيرة أقل، ويظهر ذلك غالبًا على الأقراص الصلبة. تعتمد عليه بعض أدوات النسخ الاحتياطي.
+System managed	إدارة النظام
+System managed (currently off)	إدارة النظام (متوقف حاليًا)
+Updates off	التحديثات متوقفة
+Updates on	التحديثات مفعّلة
+Refresh rate (display {0})	معدل التحديث (الشاشة {0})
+How often the display shows a new picture at {0} x {1}. Only rates the graphics driver lists are offered. The picture may go black for a moment, and the old rate returns after 15 seconds unless you keep the new one.	كم مرة تعرض الشاشة صورة جديدة بدقة {0} x {1}. تُعرض فقط المعدلات التي يذكرها برنامج تشغيل الرسومات. قد تسودّ الصورة لحظة، ويعود المعدل القديم بعد 15 ثانية ما لم تُبقِ على الجديد.
+One of the largest latency gains available: a new frame waits up to 16.7 ms at 60 Hz, 6.9 ms at 144 Hz and 4.2 ms at 240 Hz. Uses a little more power.	من أكبر مكاسب زمن الاستجابة المتاحة: ينتظر الإطار الجديد حتى 16.7 ms عند 60 Hz، و6.9 ms عند 144 Hz، و4.2 ms عند 240 Hz. يستهلك طاقة أكثر قليلاً.
+This is the highest rate available at this resolution.	هذا أعلى معدل متاح بهذه الدقة.
+Choose {0} Hz for the lowest latency.	اختر {0} Hz لأقل زمن استجابة.
+Display {0}	الشاشة {0}
+Keyboard repeat delay	تأخير تكرار لوحة المفاتيح
+How long you hold a key before it starts repeating, as in Keyboard Properties.	المدة التي تضغط فيها على مفتاح قبل أن يبدأ التكرار، كما في خصائص لوحة المفاتيح.
+Shorter feels quicker when typing and moving the text cursor. The first key press is never delayed, and games normally ignore this.	الأقصر يبدو أسرع عند الكتابة وتحريك المؤشر. لا تتأخر الضغطة الأولى أبدًا، وتتجاهل الألعاب هذا عادة.
+Personal preference; choose the shortest delay for a quicker desktop.	تفضيل شخصي، اختر أقصر تأخير لسطح مكتب أسرع.
+keyboard delay	تأخير لوحة المفاتيح
+Shortest (about 250 ms)	الأقصر (نحو 250 ms)
+Short (default)	قصير (افتراضي)
+Longest (about 1 s)	الأطول (نحو ثانية)
+Menu opening delay	تأخير فتح القوائم
+How long Windows waits before a submenu opens when you point at it. Affects classic menus.	المدة التي ينتظرها Windows قبل فتح قائمة فرعية عند الإشارة إليها. يؤثر في القوائم الكلاسيكية.
+Submenus open sooner. No effect in games.	تُفتح القوائم الفرعية أسرع. لا أثر في الألعاب.
+Personal preference; 100 ms feels quick without submenus opening by accident.	تفضيل شخصي، ويبدو 100 ms سريعًا دون أن تُفتح القوائم بالخطأ.
+menu delay	تأخير القوائم
+400 ms (default)	400 ms (افتراضي)
+Enhance pointer precision (mouse acceleration)	تحسين دقة المؤشر (تسارع الفأرة)
+Makes the pointer travel further when you move the mouse faster. The same switch as in Mouse Properties, set through SystemParametersInfo.	يجعل المؤشر يقطع مسافة أكبر عندما تحرك الفأرة أسرع. المفتاح نفسه في خصائص الفأرة، ويُضبط عبر SystemParametersInfo.
+Off makes the same hand movement always cover the same distance, which many shooter players prefer. Games that read raw input ignore it. The desktop pointer will feel different.	عند الإيقاف تقطع حركة اليد نفسها المسافة نفسها دائمًا، وهذا ما يفضله كثير من لاعبي التصويب. تتجاهله الألعاب التي تقرأ الإدخال الخام. وسيبدو مؤشر سطح المكتب مختلفًا.
+Personal preference; turn off for consistent aim.	تفضيل شخصي، أوقفه لتصويب ثابت.
+Sticky, Filter and Toggle Keys shortcuts	اختصارات المفاتيح اللاصقة والتصفية والتبديل
+Pressing Shift five times, holding right Shift, or holding Num Lock opens an accessibility prompt. This changes the shortcuts only; the features stay available in Settings.	الضغط على Shift خمس مرات أو إبقاء Shift الأيمن أو Num Lock مضغوطًا يفتح رسالة إمكانية الوصول. يغير هذا الاختصارات فقط، وتبقى الميزات متاحة في الإعدادات.
+Off stops the prompt from pulling you out of a game when you tap or hold Shift. No effect on frame rate.	الإيقاف يمنع الرسالة من إخراجك من اللعبة عند الضغط على Shift. لا أثر على معدل الإطارات.
+Turn off if the prompt interrupts your games. Keep on if you use these features.	أوقفه إن كانت الرسالة تقاطع ألعابك. أبقه إن كنت تستخدم هذه الميزات.
+Variable refresh rate for older games	معدل تحديث متغير للألعاب القديمة
+Lets Windows use variable refresh rate in full-screen DirectX 11 games that do not support it themselves. Needs a G-SYNC, FreeSync or Adaptive-Sync display and a driver that supports it.	يتيح لـ Windows استخدام معدل التحديث المتغير في ألعاب DirectX 11 بملء الشاشة التي لا تدعمه بنفسها. يحتاج إلى شاشة G-SYNC أو FreeSync أو Adaptive-Sync وبرنامج تشغيل يدعمها.
+Less tearing and stutter in those games. Nothing changes on a fixed-refresh display or in games with their own support.	تمزق وتقطع أقل في تلك الألعاب. لا يتغير شيء على شاشة بمعدل ثابت أو في ألعاب لها دعمها الخاص.
+Turn on if your display supports variable refresh rate.	فعّله إن كانت شاشتك تدعم معدل التحديث المتغير.
+Power Throttling	تقييد الطاقة
+Windows runs background programs at lower, more efficient clocks. This policy turns that off for every program.	يشغّل Windows برامج الخلفية بترددات أقل وأكثر كفاءة. توقف هذه السياسة ذلك لكل البرامج.
+Can help work that runs behind another window, such as rendering or streaming. The game in front is normally not throttled. Uses more power.	قد يفيد عملاً يجري خلف نافذة أخرى مثل التصيير أو البث. اللعبة الأمامية لا تُقيد عادة. يستهلك طاقة أكثر.
+Turn off only if background work is slow, and not on battery.	أوقفه فقط إن كان عمل الخلفية بطيئًا، وليس على البطارية.
+Windows decides	يقرر Windows
+Fast startup	بدء التشغيل السريع
+Shutting down saves the Windows kernel and drivers to disk and reloads them at the next start, instead of starting clean. Restart always starts clean.	عند إيقاف التشغيل تُحفظ نواة Windows وبرامج التشغيل على القرص وتُحمّل في البدء التالي بدلاً من بدء نظيف. أما إعادة التشغيل فتبدأ نظيفة دائمًا.
+Off gives a clean start every time, which can cure driver and USB faults that survive a shutdown. Starting takes longer. No effect on speed afterwards.	الإيقاف يعطي بدءًا نظيفًا كل مرة، وقد يعالج أعطال برامج التشغيل وUSB التي تبقى بعد إيقاف التشغيل. يستغرق البدء وقتًا أطول. لا أثر على السرعة بعده.
+Turn off if problems go away after Restart but not after Shut down, or if you dual-boot.	أوقفه إن كانت المشكلات تختفي بعد إعادة التشغيل لا بعد إيقاف التشغيل، أو إن كان لديك نظامان.
+Hibernation turned on	تفعيل الإسبات
+Hibernation is off on this PC, so fast startup is not used.	الإسبات متوقف على هذا الجهاز، لذا لا يُستخدم بدء التشغيل السريع.
+Microsoft Edge running in the background	عمل Microsoft Edge في الخلفية
+Policies for startup boost and background apps, which keep Edge processes running while no Edge window is open. Edge will say it is managed by your organization.	سياسات لتعزيز بدء التشغيل وتطبيقات الخلفية التي تبقي عمليات Edge قيد التشغيل دون نافذة مفتوحة. سيذكر Edge أن مؤسستك تديره.
+Frees the memory those processes use. Edge opens a little slower.	يحرر الذاكرة التي تستخدمها تلك العمليات. يُفتح Edge أبطأ قليلاً.
+Block if Edge is not your main browser.	احظره إن لم يكن Edge متصفحك الأساسي.
+Microsoft Edge installed	Microsoft Edge مثبت
+Microsoft Edge is not installed.	Microsoft Edge غير مثبت.
+Set in Edge	يُضبط في Edge
+Drivers from Windows Update	برامج التشغيل من Windows Update
+Policy that keeps drivers out of Windows quality updates. Security and feature updates still install. You must then update every driver yourself, including fixes for driver security problems.	سياسة تستبعد برامج التشغيل من تحديثات الجودة. تستمر تحديثات الأمان والميزات. وعندها عليك تحديث كل برنامج تشغيل بنفسك، بما في ذلك إصلاحات أمانها.
+Stops Windows from replacing a graphics or network driver you chose. No direct speed effect.	يمنع Windows من استبدال برنامج تشغيل رسومات أو شبكة اخترته. لا أثر مباشر على السرعة.
+Exclude only if Windows keeps replacing a driver you installed.	استبعدها فقط إن كان Windows يستبدل باستمرار برنامج تشغيل ثبتّه.
+Saves everything in memory to the drive and powers off. Windows keeps a file of several gigabytes (hiberfil.sys) ready for it.	يحفظ كل ما في الذاكرة على القرص ثم يوقف التشغيل. يحتفظ Windows لذلك بملف حجمه عدة GB (hiberfil.sys).
+Off frees that disk space. Fast startup and hybrid sleep stop working too, and a laptop can no longer save your work when the battery runs out. No effect on speed.	الإيقاف يحرر تلك المساحة. ويتوقف معه بدء التشغيل السريع والسكون المختلط، ولا يستطيع الجهاز المحمول حفظ عملك عند نفاد البطارية. لا أثر على السرعة.
+Turn off on a desktop that needs the disk space. Keep on for laptops.	أوقفه على جهاز مكتبي يحتاج إلى المساحة. أبقه للأجهزة المحمولة.
+Firmware that supports hibernation	برنامج ثابت يدعم الإسبات
+App notifications	إشعارات التطبيقات
+The main notifications switch from Settings. Off hides the pop-ups from every app, including security and calendar reminders.	مفتاح الإشعارات الرئيسي في الإعدادات. الإيقاف يخفي النوافذ المنبثقة من كل التطبيقات، بما فيها الأمان وتذكيرات التقويم.
+No interruptions. No effect on frame rate.	لا مقاطعات. لا أثر على معدل الإطارات.
+Do Not Disturb is gentler: it silences pop-ups but keeps them in the notification center.	وضع عدم الإزعاج ألطف: يُسكت النوافذ المنبثقة ويحتفظ بها في مركز الإشعارات.
+Open File Explorer to This PC	فتح مستكشف الملفات على هذا الكمبيوتر
+New File Explorer windows show your drives instead of the Home page with recent files. The same choice as in Folder Options.	تعرض نوافذ مستكشف الملفات الجديدة أقراصك بدلاً من صفحة البداية والملفات الأخيرة. الخيار نفسه في خيارات المجلدات.
+Saves a click if you mostly browse drives.	يوفر نقرة إن كنت تتصفح الأقراص غالبًا.
+Personal preference.	تفضيل شخصي.
+Off (Home)	متوقف (البداية)
+Windows error reports	تقارير أخطاء Windows
+After a crash, Windows collects details and can send them to Microsoft to look for a fix.	بعد أي عطل يجمع Windows التفاصيل ويمكنه إرسالها إلى Microsoft للبحث عن حل.
+Off avoids a short burst of work after a crash. No effect otherwise, and crashes become harder to diagnose.	الإيقاف يتجنب عملاً قصيرًا بعد العطل. لا أثر غير ذلك، ويصبح تشخيص الأعطال أصعب.
+Keep on if any game or app is crashing.	أبقه مفعّلاً إن كانت لعبة أو تطبيق يتعطل.
+Short 8.3 file names	أسماء الملفات القصيرة 8.3
+Windows can give each new file a second, DOS-style short name. Off stops this on every drive. Existing short names stay.	يستطيع Windows إعطاء كل ملف جديد اسمًا ثانيًا قصيرًا بنمط DOS. الإيقاف يمنع ذلك على كل الأقراص. تبقى الأسماء القصيرة الموجودة.
+Faster creation of files in folders holding many thousands of them. Not noticeable in normal use or games.	إنشاء أسرع للملفات في مجلدات تضم آلافًا منها. لا يُلاحظ في الاستخدام العادي أو الألعاب.
+Some old installers need short names, so keep the default unless you know you do not.	تحتاج بعض برامج التثبيت القديمة إلى الأسماء القصيرة، فأبقِ الافتراضي ما لم تكن متأكدًا.
+Set per drive	يُضبط لكل قرص
+Local name lookup (LLMNR)	البحث المحلي عن الأسماء (LLMNR)
+Policy for the older protocol that asks every device on the local network for a name that DNS does not know.	سياسة للبروتوكول القديم الذي يسأل كل جهاز على الشبكة المحلية عن اسم لا يعرفه DNS.
+Off is a security improvement on shared networks. It does not change ping or speed.	الإيقاف تحسين أمني على الشبكات المشتركة. لا يغير ping أو السرعة.
+Turn off if you do not open older PCs or network drives by name.	أوقفه إن كنت لا تفتح أجهزة قديمة أو أقراص شبكة بالاسم.
+Web results in Windows Search	نتائج الويب في بحث Windows
+Policy that keeps searches from the Start menu on this PC instead of also sending them to Bing.	سياسة تبقي عمليات البحث من قائمة ابدأ على هذا الجهاز بدلاً من إرسالها أيضًا إلى Bing.
+Only apps, files and settings appear. Some Windows versions and editions may ignore this policy.	تظهر التطبيقات والملفات والإعدادات فقط. قد تتجاهل بعض إصدارات Windows هذه السياسة.
+Turn off if you never search the web from Start.	أوقفه إن كنت لا تبحث في الويب من قائمة ابدأ.
+Location services	خدمات الموقع
+Policy that turns location off for every app and user on this PC.	سياسة توقف الموقع لكل تطبيق ومستخدم على هذا الجهاز.
+Privacy only. Weather, maps, automatic time zone and Find my device stop knowing where this PC is.	للخصوصية فقط. لا يعود الطقس والخرائط والمنطقة الزمنية التلقائية والعثور على جهازي تعرف مكان هذا الجهاز.
+Turn off on a desktop that never needs its location. While off, the switch in Settings is locked.	أوقفه على جهاز مكتبي لا يحتاج إلى موقعه. وعند الإيقاف يُقفل المفتاح في الإعدادات.
+Activity history	سجل النشاط
+Policy for the record Windows keeps of the apps and files you open.	سياسة للسجل الذي يحتفظ به Windows للتطبيقات والملفات التي تفتحها.
+Privacy only. No measurable effect on speed.	للخصوصية فقط. لا أثر ملموس على السرعة.
+Turn off if you do not want this record.	أوقفه إن كنت لا تريد هذا السجل.
+Windows feedback requests	طلبات ملاحظات Windows
+How often Windows asks for your opinion. Off is the same as 'Never' in Settings.	كم مرة يسألك Windows عن رأيك. الإيقاف يساوي 'أبدًا' في الإعدادات.
+Fewer pop-ups. No effect on speed.	نوافذ منبثقة أقل. لا أثر على السرعة.
+Recall regularly saves pictures of your screen so you can search them. It exists only on Copilot+ PCs. Blocking it uses two policies and makes Windows delete snapshots it already saved; undoing the change does not bring those back.	يحفظ Recall صورًا لشاشتك بانتظام لتتمكن من البحث فيها. يوجد فقط على أجهزة Copilot+. يستخدم الحظر سياستين ويجعل Windows يحذف اللقطات المحفوظة، ولا يعيدها التراجع عن التغيير.
+On a Copilot+ PC: no more background snapshots and the disk space they use. On other PCs: nothing changes.	على جهاز Copilot+: لا لقطات في الخلفية ولا مساحة تستهلكها. على الأجهزة الأخرى: لا يتغير شيء.
+Block if you never use Recall.	احظره إن كنت لا تستخدم Recall أبدًا.
+You decide	أنت تقرر
+Click to Do	انقر للتنفيذ (Click to Do)
+Analyses what is on the screen and offers AI actions when you hold the Windows key and click.	يحلل ما على الشاشة ويعرض إجراءات ذكاء اصطناعي عند الضغط على مفتاح Windows والنقر.
+Removes the overlay. No effect on frame rate.	يزيل النافذة العائمة. لا أثر على معدل الإطارات.
+Block if it opens by accident.	احظره إن كان يُفتح بالخطأ.
+AI tools in Paint	أدوات الذكاء الاصطناعي في Paint
+Cocreator, Image Creator and generative fill in the Paint app. Normal drawing tools stay.	Cocreator وImage Creator والتعبئة التوليدية في تطبيق Paint. تبقى أدوات الرسم العادية.
+A simpler Paint. No effect on speed.	تطبيق Paint أبسط. لا أثر على السرعة.
+Copilot and sidebar in Edge	Copilot والشريط الجانبي في Edge
+Hides the Edge sidebar and the Copilot button in its toolbar. Edge will say it is managed by your organization.	يخفي الشريط الجانبي في Edge وزر Copilot في شريط أدواته. سيذكر Edge أن مؤسستك تديره.
+A cleaner window and a little less memory while Edge is open.	نافذة أنظف وذاكرة أقل قليلاً أثناء فتح Edge.
+Block if you do not use them.	احظرها إن كنت لا تستخدمها.
+Auto HDR	HDR تلقائي
+Converts the picture of DirectX 11 and 12 games without HDR support to HDR. Needs an HDR display with HDR turned on in Windows.	يحوّل صورة ألعاب DirectX 11 و12 التي لا تدعم HDR إلى HDR. يحتاج إلى شاشة HDR مع تفعيل HDR في Windows.
+Better highlights on an HDR display for a small GPU cost. Off saves that cost.	إضاءات أفضل على شاشة HDR مقابل تكلفة بسيطة على بطاقة الرسومات. الإيقاف يوفر تلك التكلفة.
+Turn off if you prefer frame rate, or if colours look wrong.	أوقفه إن كنت تفضل معدل الإطارات أو إن بدت الألوان خاطئة.
+Controller button opens Game Bar	زر وحدة التحكم يفتح Game Bar
+Pressing the Xbox button on a controller opens Game Bar over the game.	الضغط على زر Xbox في وحدة التحكم يفتح Game Bar فوق اللعبة.
+Off stops accidental overlays and focus loss in a game. No effect on frame rate.	الإيقاف يمنع النوافذ العرضية وفقدان التركيز في اللعبة. لا أثر على معدل الإطارات.
+Turn off if Steam or a game uses the same button.	أوقفه إن كان Steam أو لعبة ما يستخدم الزر نفسه.
+Taskbar animations	حركات شريط المهام
+Fades and slides on the taskbar, as in Performance Options.	التلاشي والانزلاق على شريط المهام، كما في خيارات الأداء.
+A slightly snappier taskbar. No effect in games.	شريط مهام أسرع قليلاً. لا أثر في الألعاب.
+App launch tracking	تتبع تشغيل التطبيقات
+Windows counts which apps you open to sort Start and search results.	يحصي Windows التطبيقات التي تفتحها لترتيب قائمة ابدأ ونتائج البحث.
+Privacy only. Start no longer lists your most used apps.	للخصوصية فقط. لا تعود قائمة ابدأ تعرض أكثر تطبيقاتك استخدامًا.
+Turn off if you do not want this list.	أوقفه إن كنت لا تريد هذه القائمة.
+Recently opened files	الملفات المفتوحة حديثًا
+Shows files you opened in Start, jump lists and File Explorer.	يعرض الملفات التي فتحتها في قائمة ابدأ وقوائم الانتقال ومستكشف الملفات.
+Privacy only. Turning it off also clears the current lists.	للخصوصية فقط. الإيقاف يمسح القوائم الحالية أيضًا.
+Turn off on a shared PC.	أوقفه على جهاز مشترك.
+Language list for websites	قائمة اللغات للمواقع
+Lets websites read your list of languages to choose what to show.	يتيح للمواقع قراءة قائمة لغاتك لاختيار ما تعرضه.
+Privacy only. Some sites may open in another language.	للخصوصية فقط. قد تُفتح بعض المواقع بلغة أخرى.
+Online speech recognition	التعرف على الكلام عبر الإنترنت
+Sends your voice to Microsoft for dictation and apps that use Windows speech services.	يرسل صوتك إلى Microsoft للإملاء والتطبيقات التي تستخدم خدمات الكلام في Windows.
+Privacy only. Off stops voice typing with Windows+H.	للخصوصية فقط. الإيقاف يعطل الكتابة بالصوت عبر Windows+H.
+Turn on only if you dictate.	فعّله فقط إن كنت تستخدم الإملاء.
+Learning from typing and handwriting	التعلم من الكتابة والخط اليدوي
+Windows collects words you type and write to build a personal dictionary.	يجمع Windows الكلمات التي تكتبها لبناء قاموس شخصي.
+Privacy only. Typing suggestions get less personal.	للخصوصية فقط. تصبح اقتراحات الكتابة أقل تخصيصًا.
+Turn off if you do not use typing suggestions.	أوقفه إن كنت لا تستخدم اقتراحات الكتابة.
+Automatic Store app updates	تحديث تطبيقات المتجر تلقائيًا
+Policy that stops the Microsoft Store from updating apps by itself. Windows Update is not affected. You must then update Store apps yourself, including security fixes.	سياسة تمنع Microsoft Store من تحديث التطبيقات بنفسه. لا يتأثر Windows Update. وعندها عليك تحديث تطبيقات المتجر بنفسك، بما في ذلك إصلاحات الأمان.
+No surprise app downloads while you play online. No effect on frame rate.	لا تنزيلات مفاجئة للتطبيقات أثناء اللعب عبر الإنترنت. لا أثر على معدل الإطارات.
+The background download limit is a safer way to keep games free of lag.	حد التنزيل في الخلفية طريقة أكثر أمانًا لإبقاء الألعاب بلا تأخر.
+Automatic promotional app installs	تثبيت التطبيقات الدعائية تلقائيًا
+Windows can silently install suggested Store apps for your account.	يستطيع Windows تثبيت تطبيقات متجر مقترحة لحسابك دون إعلامك.
+Stops unwanted apps returning. No direct speed effect.	يمنع عودة التطبيقات غير المرغوبة. لا أثر مباشر على السرعة.
+Suggestions in Start	الاقتراحات في قائمة ابدأ
+Occasional app suggestions in the Start menu.	اقتراحات تطبيقات عرضية في قائمة ابدأ.
+Advertising ID	معرّف الإعلانات
+Lets apps use a per-user identifier for personalised ads.	يتيح للتطبيقات استخدام معرّف خاص بك لعرض إعلانات مخصصة.
+Privacy only.	للخصوصية فقط.
+Diagnostic data level	مستوى بيانات التشخيص
+Policy limiting Windows diagnostic data to the 'Required' level. Security updates are unaffected.	سياسة تقصر بيانات تشخيص Windows على المستوى 'المطلوب'. لا تتأثر تحديثات الأمان.
+Slightly less background upload. Mostly a privacy choice.	رفع أقل قليلاً في الخلفية. خيار خصوصية في الغالب.
+Required only	المطلوب فقط
+Search highlights	مميزات البحث
+Policy for the daily pictures and trending content that Windows downloads into the search box and search window.	سياسة للصور اليومية والمحتوى الرائج الذي ينزّله Windows إلى مربع البحث ونافذته.
+A calmer search window with less online content. Local search is unaffected.	نافذة بحث أهدأ بمحتوى أقل من الإنترنت. لا يتأثر البحث المحلي.
+{0} Applies to the active power plan while plugged in.	{0} ينطبق على خطة الطاقة الفعالة أثناء توصيل الكهرباء.
+Only for CPUs with performance and efficiency cores.	فقط للمعالجات ذات أنوية الأداء والكفاءة.
+Active power plan	خطة الطاقة الفعالة
+Selects one of the power plans installed on this PC.	يختار إحدى خطط الطاقة المثبتة على هذا الجهاز.
+High performance keeps clocks up and cores awake. On modern CPUs, Balanced is usually within 1-2% in games and cooler at idle.	خطة الأداء العالي تبقي الترددات مرتفعة والأنوية مستيقظة. على المعالجات الحديثة تكون الخطة المتوازنة عادة ضمن 1-2% في الألعاب وأبرد عند الخمول.
+Use Gaming Mode to switch to a performance plan only while a game runs.	استخدم وضع الألعاب للانتقال إلى خطة أداء أثناء تشغيل اللعبة فقط.
+Minimum processor state	أدنى حالة للمعالج
+Lowest clock the CPU may drop to when idle.	أقل تردد يمكن أن ينزل إليه المعالج عند الخمول.
+100% removes clock ramp-up delay but adds idle heat. Little effect on CPUs that manage their own clocks (Speed Shift, CPPC).	100% يزيل تأخر رفع التردد لكنه يضيف حرارة عند الخمول. أثره قليل على المعالجات التي تدير تردداتها بنفسها (Speed Shift وCPPC).
+Maximum processor state	أقصى حالة للمعالج
+Highest clock the CPU may use. 99% disables turbo boost, which lowers heat and noise.	أعلى تردد يمكن للمعالج استخدامه. 99% يعطل Turbo Boost، وهذا يقلل الحرارة والضجيج.
+Anything below 100% costs performance. Useful for a silent profile only.	أي قيمة دون 100% تكلف أداءً. مفيد لملف صامت فقط.
+99% (no boost)	99% (بدون Boost)
+Processor boost mode	وضع تعزيز المعالج
+How eagerly Windows requests turbo clocks above base frequency.	مدى حماس Windows في طلب ترددات Turbo فوق التردد الأساسي.
+Aggressive reaches top clocks sooner. Disabled runs much cooler and slower.	الوضع القوي يصل إلى أعلى الترددات أسرع. والتعطيل يجعله أبرد وأبطأ بكثير.
+Efficient enabled	مفعّل بكفاءة
+Efficient aggressive	قوي بكفاءة
+0 (performance)	0 (أداء)
+33 (Balanced default)	33 (افتراضي الخطة المتوازنة)
+80 (efficiency)	80 (كفاءة)
+Energy performance preference	تفضيل أداء الطاقة
+Hint to the CPU's own clock control: 0 favours speed, 100 favours efficiency.	تلميح لتحكم المعالج في تردداته: 0 يفضل السرعة و100 يفضل الكفاءة.
+Lower values raise clocks faster under light, bursty load.	القيم الأقل ترفع الترددات أسرع تحت حمل خفيف متقطع.
+Compare 0 and 25 for latency-sensitive games.	قارن 0 و25 للألعاب الحساسة لزمن الاستجابة.
+Energy performance preference (P-cores)	تفضيل أداء الطاقة (P-cores)
+The same hint for the higher-performance core class.	التلميح نفسه لفئة الأنوية الأعلى أداءً.
+Lower values raise P-core clocks faster.	القيم الأقل ترفع ترددات P-core أسرع.
+Hybrid CPU	معالج هجين
+Keep parking on: AMD's chipset driver uses it to hold games on one chiplet of this CPU.	أبقِ إيقاف الأنوية مفعّلاً: يستخدمه برنامج شريحة AMD لإبقاء الألعاب على شريحة واحدة من هذا المعالج.
+100% (parking off)	100% (بدون إيقاف الأنوية)
+Core parking: minimum unparked cores	إيقاف الأنوية: أدنى عدد أنوية مستيقظة
+Percentage of cores Windows keeps awake. 100% disables parking.	نسبة الأنوية التي يبقيها Windows مستيقظة. 100% يعطل إيقاف الأنوية.
+Can smooth frame times in games that spread work across threads. Raises idle power.	قد يسلّس أزمنة الإطارات في الألعاب التي توزع العمل على المسارات. يزيد الطاقة عند الخمول.
+Core parking: P-cores	إيقاف الأنوية: P-cores
+The same setting for the higher-performance core class.	الإعداد نفسه لفئة الأنوية الأعلى أداءً.
+Keeps P-cores ready for the game's main thread.	يبقي أنوية P-core جاهزة للمسار الرئيسي للعبة.
+Hybrid thread scheduling policy	سياسة جدولة المسارات الهجينة
+Which core class Windows prefers for normal threads.	أي فئة أنوية يفضلها Windows للمسارات العادية.
+'Automatic' lets Windows and the CPU's own hints decide (Thread Director on Intel). Forcing P-cores can help a few older games and hurt others.	'تلقائي' يترك القرار لـ Windows وتلميحات المعالج (Thread Director لدى Intel). فرض P-cores قد يفيد بضع ألعاب قديمة ويضر غيرها.
+Prefer performance cores	تفضيل أنوية الأداء
+Performance cores only	أنوية الأداء فقط
+Prefer efficiency cores	تفضيل أنوية الكفاءة
+PCI Express link power management	إدارة طاقة وصلة PCI Express
+Lets idle PCIe links enter low-power states (ASPM).	يتيح لوصلات PCIe الخاملة دخول حالات طاقة منخفضة (ASPM).
+Off removes link wake-up time (microseconds). Saves power when on.	الإيقاف يزيل زمن استيقاظ الوصلة (ميكروثوانٍ). والتفعيل يوفر الطاقة.
+Moderate savings	توفير معتدل
+Maximum savings	أقصى توفير
+USB selective suspend	التعليق الانتقائي لـ USB
+Lets Windows suspend idle USB devices.	يتيح لـ Windows تعليق أجهزة USB الخاملة.
+Off can fix dropouts from USB audio, Wi-Fi adapters or controllers. No effect on frame rate.	قد يصلح الإيقاف انقطاعات صوت USB أو محوّلات Wi-Fi أو وحدات التحكم. لا أثر على معدل الإطارات.
+This PC is online through a USB Wi-Fi adapter, which suspend can interrupt.	هذا الجهاز متصل عبر محوّل Wi-Fi بمنفذ USB، وقد يقطعه التعليق.
+Turn off hard disk after	إيقاف القرص الصلب بعد
+Idle time before Windows spins down hard disks.	مدة الخمول قبل أن يوقف Windows دوران الأقراص الصلبة.
+Never avoids multi-second stalls when a parked hard disk wakes up.	'أبدًا' يتجنب توقفات لعدة ثوانٍ عند استيقاظ قرص صلب متوقف.
+20 minutes	20 دقيقة
+60 minutes	60 دقيقة
+No hard disk found.	لم يُعثر على قرص صلب.
+Hard disk	قرص صلب
+50% (default)	50% (افتراضي)
+Cores woken by input	الأنوية التي يوقظها الإدخال
+Share of cores Windows wakes when it detects input such as a mouse click or key press.	حصة الأنوية التي يوقظها Windows عند اكتشاف إدخال مثل نقرة فأرة أو ضغطة مفتاح.
+100% has every core ready when you act, without keeping cores awake all the time. No effect if core parking is already off.	100% يجهز كل نواة عندما تتصرف دون إبقائها مستيقظة طوال الوقت. لا أثر إن كان إيقاف الأنوية معطلاً أصلاً.
+Try 100% if you leave core parking on.	جرّب 100% إن أبقيت إيقاف الأنوية مفعّلاً.
+Cores woken by input (P-cores)	الأنوية التي يوقظها الإدخال (P-cores)
+100% has every P-core ready when you act.	100% يجهز كل نواة P-core عندما تتصرف.
+Processor idle states	حالات خمول المعالج
+Idle cores enter sleep states and need a moment to wake. Turning this off keeps every core running at all times. Microsoft documents it for real-time devices, not for everyday PCs.	تدخل الأنوية الخاملة حالات سكون وتحتاج لحظة لتستيقظ. إيقاف هذا يبقي كل نواة تعمل طوال الوقت. توثقه Microsoft لأجهزة الوقت الحقيقي لا للأجهزة اليومية.
+Off removes the microseconds a core needs to wake. The CPU runs much hotter and uses far more power, Task Manager shows 100%, and boost clocks can drop, which may lower frame rates.	الإيقاف يزيل الميكروثواني التي تحتاجها النواة لتستيقظ. يعمل المعالج أسخن بكثير ويستهلك طاقة أكبر بكثير، ويعرض مدير المهام 100%، وقد تنخفض ترددات Boost فيقل معدل الإطارات.
+Off (always awake)	متوقف (مستيقظ دائمًا)
+Leave on. Turn off only for a short test with good cooling, and never on a laptop.	اتركه مفعّلاً. أوقفه فقط لاختبار قصير مع تبريد جيد، ولا توقفه أبدًا على جهاز محمول.
+Not offered on laptops because of heat.	غير متاح على الأجهزة المحمولة بسبب الحرارة.
+Desktop PC	جهاز مكتبي
+NVMe idle latency tolerance	تحمّل زمن استجابة NVMe عند الخمول
+How slow a wake-up Windows accepts when it lets an idle NVMe SSD enter a sleep state. 0 is the documented value for performance plans.	مدى بطء الاستيقاظ الذي يقبله Windows عندما يُدخل قرص NVMe خاملاً في السكون. 0 هي القيمة الموثقة لخطط الأداء.
+0 keeps the drive ready, which can remove tiny pauses after idle moments. No effect on sustained speed. The SSD idles warmer.	القيمة 0 تبقي القرص جاهزًا، وقد تزيل توقفات صغيرة بعد الخمول. لا أثر على السرعة المستمرة. يكون القرص أدفأ عند الخمول.
+0 ms (stay ready)	0 ms (جاهز دائمًا)
+15 ms (Balanced default)	15 ms (افتراضي الخطة المتوازنة)
+100 ms (save power)	100 ms (توفير الطاقة)
+Try 0 if the PC hesitates after short pauses, then compare.	جرّب 0 إن كان الجهاز يتردد بعد توقفات قصيرة، ثم قارن.
+No NVMe drive found.	لم يُعثر على قرص NVMe.
+NVMe SSD	قرص NVMe SSD
+SATA link power management	إدارة طاقة وصلة SATA
+Lets the link to an idle SATA drive sleep. The host (HIPM) or the drive (DIPM) can start it.	يتيح لوصلة قرص SATA الخامل أن تسكن. يمكن أن يبدأ ذلك المضيف (HIPM) أو القرص (DIPM).
+Active keeps the link awake, which can cure short freezes with some SATA SSDs. Uses slightly more power.	'نشط' يبقي الوصلة مستيقظة، وقد يعالج تجمدات قصيرة مع بعض أقراص SATA SSD. يستهلك طاقة أكثر قليلاً.
+Active (no sleep)	نشط (بدون سكون)
+HIPM (Balanced default)	HIPM (افتراضي الخطة المتوازنة)
+Choose Active if a SATA drive freezes for a moment.	اختر نشط إن كان قرص SATA يتجمد لحظة.
+No SATA drive found.	لم يُعثر على قرص SATA.
+SATA drive	قرص SATA
+USB 3 link power management	إدارة طاقة وصلة USB 3
+Lets idle USB 3 links enter low-power states (U1 and U2).	يتيح لوصلات USB 3 الخاملة دخول حالات طاقة منخفضة (U1 وU2).
+Off can fix dropouts from USB 3 capture cards, drives and headsets. No effect on mice and keyboards, which use USB 2.	قد يصلح الإيقاف انقطاعات بطاقات الالتقاط والأقراص وسماعات USB 3. لا أثر على الفأرات ولوحات المفاتيح التي تستخدم USB 2.
+Minimum savings	أدنى توفير
+Turn off only if a USB 3 device drops out.	أوقفه فقط إن كان جهاز USB 3 ينقطع.
+Wi-Fi adapter power saving	توفير طاقة محوّل Wi-Fi
+How much the Wi-Fi adapter may sleep between packets.	مقدار ما يمكن لمحوّل Wi-Fi أن يسكن بين الحزم.
+Maximum performance avoids delays while the adapter wakes up. Any other value can add ping spikes.	أقصى أداء يتجنب التأخير أثناء استيقاظ المحوّل. وأي قيمة أخرى قد تضيف ارتفاعات في ping.
+Maximum performance	أقصى أداء
+Low savings	توفير منخفض
+Medium savings	توفير متوسط
+No Wi-Fi adapter found.	لم يُعثر على محوّل Wi-Fi.
+Wi-Fi adapter	محوّل Wi-Fi
+System cooling policy	سياسة تبريد النظام
+What Windows does first when the PC gets warm. Active speeds up the fans; Passive slows the CPU.	ما يفعله Windows أولاً عندما يسخن الجهاز. 'نشط' يسرّع المراوح، و'خامل' يبطئ المعالج.
+Active keeps clocks up at the cost of fan noise. Matters mostly on laptops; many desktops control fans in firmware.	'نشط' يبقي الترددات مرتفعة مقابل ضجيج المراوح. يهم غالبًا على الأجهزة المحمولة، فكثير من الأجهزة المكتبية تتحكم بالمراوح من البرنامج الثابت.
+Active (fans first)	نشط (المراوح أولاً)
+Passive (slow down first)	خامل (الإبطاء أولاً)
+Page file	ملف الصفحات
+Backing store for committed memory. APEX never offers 'no page file': many games reserve far more memory than they use and crash without one.	مخزن مساند للذاكرة الملتزَم بها. لا يعرض APEX أبدًا خيار 'بدون ملف صفحات': تحجز ألعاب كثيرة ذاكرة أكبر بكثير مما تستخدم وتتعطل بدونه.
+A fixed size avoids growth pauses under heavy commit. Otherwise no speed difference.	الحجم الثابت يتجنب توقفات التوسع عند الحجز الكبير. وإلا فلا فرق في السرعة.
+Fixed {0} GB on {1}	ثابت {0} GB على {1}
+Memory compression	ضغط الذاكرة
+Compresses rarely used pages in RAM instead of writing them to disk.	يضغط الصفحات قليلة الاستخدام داخل الذاكرة بدلاً من كتابتها على القرص.
+Keep on with 16 GB or less. With plenty of free RAM it hardly runs, so turning it off changes little.	أبقه مفعّلاً مع 16 GB أو أقل. مع ذاكرة حرة وفيرة نادرًا ما يعمل، فإيقافه لا يغير الكثير.
+TCP receive window auto-tuning	الضبط التلقائي لنافذة استقبال TCP
+Grows the TCP receive window to match your connection. Disabling it caps downloads on fast links and is a common mistake in tweak guides.	يوسّع نافذة استقبال TCP لتناسب اتصالك. تعطيله يحد التنزيل على الخطوط السريعة، وهو خطأ شائع في أدلة التعديلات.
+Normal gives full download speed. 'Highly restricted' can trade throughput for lower latency under load.	'عادي' يعطي سرعة التنزيل الكاملة. و'مقيد بشدة' قد يبادل السرعة بزمن استجابة أقل تحت الحمل.
+Highly restricted	مقيد بشدة
+TCP congestion control	التحكم بازدحام TCP
+Algorithm that decides how fast TCP uploads ramp up. BBRv2 paces by measured bandwidth instead of filling queues. Some builds have had problems with BBR2 and local connections.	خوارزمية تحدد سرعة تصاعد الرفع عبر TCP. ينظم BBRv2 الإرسال حسب عرض النطاق المقاس بدلاً من ملء الطوابير. واجهت بعض الإصدارات مشكلات مع BBR2 والاتصالات المحلية.
+Affects this PC's TCP uploads only. BBR2 can lower latency while uploading. Most game traffic is UDP and is not affected.	يؤثر فقط في الرفع عبر TCP من هذا الجهاز. قد يقلل BBR2 زمن الاستجابة أثناء الرفع. معظم حركة الألعاب UDP ولا تتأثر.
+Try BBR2 if the bufferbloat test shows high upload latency, then compare.	جرّب BBR2 إن أظهر اختبار Bufferbloat زمن رفع مرتفعًا، ثم قارن.
+Explicit Congestion Notification	إشعار الازدحام الصريح (ECN)
+Lets routers signal congestion by marking packets instead of dropping them.	يتيح للموجّهات الإشارة إلى الازدحام بوسم الحزم بدلاً من إسقاطها.
+Helps only when your router runs an ECN-aware queue such as CAKE or FQ-CoDel. A few old devices mishandle it.	يفيد فقط عندما يشغّل الموجّه طابورًا يدعم ECN مثل CAKE أو FQ-CoDel. تسيء بضعة أجهزة قديمة التعامل معه.
+Turn on if your router runs CAKE or FQ-CoDel with ECN.	فعّله إن كان الموجّه يشغّل CAKE أو FQ-CoDel مع ECN.
+TCP timestamps	طوابع TCP الزمنية
+RFC 1323 timestamps improve round-trip estimates and cost 12 bytes per packet.	طوابع RFC 1323 تحسّن تقدير زمن الذهاب والإياب وتكلف 12 بايت لكل حزمة.
+Not measurable on home connections.	لا يمكن قياسه على الاتصالات المنزلية.
+Receive Side Scaling (global)	توزيع الاستقبال RSS (عام)
+Spreads network interrupt processing over several cores.	يوزع معالجة مقاطعات الشبكة على عدة أنوية.
+Should stay on. Off can bottleneck fast links on one core.	يجب أن يبقى مفعّلاً. الإيقاف قد يخنق الخطوط السريعة على نواة واحدة.
+Receive Segment Coalescing (global)	دمج مقاطع الاستقبال RSC (عام)
+Merges incoming TCP segments to save CPU time.	يدمج مقاطع TCP الواردة لتوفير وقت المعالج.
+On lowers CPU use for downloads. Off can shave microseconds from TCP receive latency; UDP games are unaffected.	التفعيل يقلل استخدام المعالج أثناء التنزيل. والإيقاف قد يوفر ميكروثوانٍ من زمن استقبال TCP، ولا تتأثر ألعاب UDP.
+Interrupt moderation	تنظيم المقاطعات
+Groups packets before interrupting the CPU.	يجمع الحزم قبل مقاطعة المعالج.
+Off lowers receive latency by tens of microseconds and raises CPU use. Can cost frames when CPU-limited.	الإيقاف يقلل زمن الاستقبال بعشرات الميكروثواني ويزيد استخدام المعالج. قد يكلف إطارات عندما يكون المعالج هو الحد.
+Energy Efficient Ethernet	Ethernet الموفرة للطاقة (EEE)
+Lets the link sleep between packets (802.3az).	يتيح للوصلة أن تسكن بين الحزم (802.3az).
+Off avoids wake-up delay and fixes link drops with some switches.	الإيقاف يتجنب تأخر الاستيقاظ ويصلح انقطاعات الوصلة مع بعض المحولات الشبكية.
+Vendor power saving that lowers signal strength on short cables.	توفير طاقة من المصنّع يخفض قوة الإشارة على الكابلات القصيرة.
+Off can fix unstable links.	قد يصلح الإيقاف الوصلات غير المستقرة.
+Adapter power saving mode	وضع توفير طاقة المحوّل
+Vendor idle power saving.	توفير طاقة الخمول من المصنّع.
+Off avoids wake-up delay after idle periods.	الإيقاف يتجنب تأخر الاستيقاظ بعد فترات الخمول.
+Selective suspend	التعليق الانتقائي
+Lets Windows suspend an idle USB network adapter.	يتيح لـ Windows تعليق محوّل شبكة USB الخامل.
+Off avoids wake-up delay and dropouts after idle periods.	الإيقاف يتجنب تأخر الاستيقاظ والانقطاعات بعد فترات الخمول.
+Flow control	التحكم بالتدفق
+Ethernet pause frames, which let either end stop the other from sending.	إطارات توقف Ethernet التي تتيح لأي طرف إيقاف الآخر عن الإرسال.
+Off can prevent one busy device from stalling the link, at the risk of drops.	قد يمنع الإيقاف جهازًا مشغولاً من تعطيل الوصلة، مع خطر إسقاط حزم.
+Receive Side Scaling	توزيع الاستقبال RSS
+Spreads receive processing over several cores.	يوزع معالجة الاستقبال على عدة أنوية.
+Keep on.	أبقه مفعّلاً.
+Large Send Offload (IPv4)	تفريغ الإرسال الكبير LSO (IPv4)
+The adapter splits large TCP sends.	يقسم المحوّل عمليات إرسال TCP الكبيرة.
+Saves CPU on uploads. Turn off only if you measure a problem.	يوفر المعالج أثناء الرفع. أوقفه فقط إن قست مشكلة.
+Large Send Offload (IPv6)	تفريغ الإرسال الكبير LSO (IPv6)
+Receive Segment Coalescing (IPv4)	دمج مقاطع الاستقبال RSC (IPv4)
+The adapter merges incoming TCP segments.	يدمج المحوّل مقاطع TCP الواردة.
+Saves CPU on downloads; no effect on UDP games.	يوفر المعالج أثناء التنزيل، ولا أثر على ألعاب UDP.
+Receive Segment Coalescing (IPv6)	دمج مقاطع الاستقبال RSC (IPv6)
+UDP receive offload (URO)	تفريغ استقبال UDP (URO)
+The adapter merges incoming UDP packets of one connection.	يدمج المحوّل حزم UDP الواردة لاتصال واحد.
+Saves CPU on fast UDP downloads. Off hands each packet to Windows separately; a gain in games is unproven, so compare.	يوفر المعالج أثناء تنزيلات UDP السريعة. الإيقاف يسلم كل حزمة إلى Windows منفردة، ولم يثبت مكسب في الألعاب، لذا قارن.
+UDP checksum offload (IPv4)	تفريغ مجموع تحقق UDP (IPv4)
+The adapter computes UDP checksums.	يحسب المحوّل مجموع تحقق UDP.
+Keep on; turning it off moves work to the CPU.	أبقه مفعّلاً، فإيقافه ينقل العمل إلى المعالج.
+TCP checksum offload (IPv4)	تفريغ مجموع تحقق TCP (IPv4)
+The adapter computes TCP checksums.	يحسب المحوّل مجموع تحقق TCP.
+Keep on; other offloads depend on it.	أبقه مفعّلاً، فعمليات التفريغ الأخرى تعتمد عليه.
+Receive buffers	مخازن الاستقبال
+Memory for incoming packets.	ذاكرة للحزم الواردة.
+More buffers prevent drops in bursts. No latency cost in normal use.	المخازن الأكثر تمنع إسقاط الحزم عند الاندفاعات. لا تكلفة على زمن الاستجابة في الاستخدام العادي.
+Transmit buffers	مخازن الإرسال
+Memory for outgoing packets.	ذاكرة للحزم الصادرة.
+Raise only if uploads are limited by the adapter.	زدها فقط إن كان المحوّل يحد الرفع.
+{0} Adapter: {1}. The adapter restarts, so the connection drops for a few seconds.	{0} المحوّل: {1}. يُعاد تشغيل المحوّل، فينقطع الاتصال بضع ثوانٍ.
+DNS servers ({0})	خوادم DNS ({0})
+IPv4 DNS servers for this adapter. DNS turns names into addresses before a connection starts. If your network also provides IPv6 DNS, Windows may still use that.	خوادم DNS من نوع IPv4 لهذا المحوّل. يحوّل DNS الأسماء إلى عناوين قبل بدء الاتصال. إن كانت شبكتك توفر DNS من نوع IPv6 أيضًا، فقد يستمر Windows في استخدامه.
+Faster lookups can speed up opening pages and matchmaking screens. It does not change in-game ping.	البحث الأسرع قد يسرّع فتح الصفحات وشاشات البحث عن مباريات. لا يغير ping داخل اللعبة.
+Run the DNS benchmark to see which responds fastest from here.	شغّل قياس DNS لمعرفة أسرع خادم يرد من مكانك.
+Automatic (router)	تلقائي (الموجّه)
+Largest packet this adapter sends. Match it to the path MTU found by the MTU test, for example 1492 on PPPoE.	أكبر حزمة يرسلها هذا المحوّل. طابقها مع MTU المسار الذي يجده اختبار MTU، مثلاً 1492 على PPPoE.
+Fixes stalls and fragmentation when the path is smaller than 1500. Lowering it otherwise only adds overhead.	يصلح التوقفات والتجزئة عندما يكون المسار أصغر من 1500. وإلا فخفضه يضيف عبئًا فقط.
+Use the MTU test: if it reports less than 1500, choose the closest lower value.	استخدم اختبار MTU: إن أظهر أقل من 1500 فاختر أقرب قيمة أقل.
+TCP delayed acknowledgment ({0})	تأكيد TCP المؤجل ({0})
+Acknowledge every TCP segment immediately instead of every second one.	تأكيد كل مقطع TCP فورًا بدلاً من كل مقطع ثانٍ.
+Can help the few games that use TCP for gameplay. No effect on UDP games; adds upstream packets.	قد يفيد الألعاب القليلة التي تستخدم TCP أثناء اللعب. لا أثر على ألعاب UDP، ويضيف حزمًا صادرة.
+Windows default (2)	افتراضي Windows (2)
+Every segment	كل مقطع
+Automatic (delayed)	تلقائي (مؤجل)
+Preloads apps you use often and manages memory compression.	يحمّل مسبقًا التطبيقات التي تستخدمها كثيرًا ويدير ضغط الذاكرة.
+Helps hard disks most. On an SSD, disabling it rarely changes anything measurable.	يفيد الأقراص الصلبة أكثر. على SSD نادرًا ما يغير تعطيله شيئًا ملموسًا.
+This PC has a hard disk, so keep it on.	في هذا الجهاز قرص صلب، لذا أبقه مفعّلاً.
+Windows Search indexing	فهرسة بحث Windows
+Indexes files for fast Start and Explorer searches.	يفهرس الملفات للبحث السريع من قائمة ابدأ ومستكشف الملفات.
+Disabling saves background disk and CPU time; searches become slow.	التعطيل يوفر وقت القرص والمعالج في الخلفية، لكن البحث يصبح بطيئًا.
+Connected User Experiences and Telemetry	تجارب المستخدم المتصلة وبيانات الاستخدام
+Uploads Windows diagnostic data.	يرفع بيانات تشخيص Windows.
+Slightly less background activity.	نشاط أقل قليلاً في الخلفية.
+Disable if you prefer; some feedback features stop working.	عطّله إن أردت، وتتوقف بعض ميزات الملاحظات.
+Downloaded Maps Manager	مدير الخرائط المنزّلة
+Keeps downloaded offline maps up to date.	يبقي الخرائط المنزّلة محدّثة.
+Sends and receives faxes.	يرسل الفاكسات ويستقبلها.
+Retail Demo	عرض المتاجر التجريبي
+Runs store demo mode.	يشغّل وضع العرض في المتاجر.
+Windows Media Player network sharing	مشاركة شبكة Windows Media Player
+Shares media libraries on the network.	يشارك مكتبات الوسائط على الشبكة.
+Phone Service	خدمة الهاتف
+Manages telephony state for apps such as Phone Link.	تدير حالة الاتصال الهاتفي لتطبيقات مثل الربط بالهاتف.
+Windows Error Reporting	الإبلاغ عن أخطاء Windows
+Collects crash reports.	يجمع تقارير الأعطال.
+Runs only after a crash. Keep it for troubleshooting.	يعمل فقط بعد عطل. أبقه لاستكشاف المشكلات.
+Remote Registry	السجل البعيد
+Lets other computers edit this registry.	يتيح لأجهزة أخرى تعديل سجل هذا الجهاز.
+Security hardening rather than speed.	تعزيز للأمان لا للسرعة.
+Print Spooler	مخزن الطباعة المؤقت
+Handles every print job, including saving to PDF from many apps.	يتولى كل مهام الطباعة، بما فيها الحفظ بصيغة PDF من تطبيقات كثيرة.
+Frees a few megabytes. With it disabled you cannot print or see your printers.	يحرر بضعة MB. عند تعطيله لا يمكنك الطباعة أو رؤية طابعاتك.
+Disable only if you never print.	عطّله فقط إن كنت لا تطبع أبدًا.
+Bluetooth Support	دعم Bluetooth
+Finds and connects Bluetooth devices.	يعثر على أجهزة Bluetooth ويصلها.
+Negligible. With it disabled, Bluetooth headsets, controllers, mice and keyboards can stop working.	لا يُذكر. عند تعطيله قد تتوقف سماعات ووحدات تحكم وفأرات ولوحات مفاتيح Bluetooth.
+Disable only if you use nothing with Bluetooth.	عطّله فقط إن كنت لا تستخدم أي جهاز Bluetooth.
+Program Compatibility Assistant	مساعد توافق البرامج
+Watches older programs and offers a fix when one fails to run.	يراقب البرامج القديمة ويعرض حلاً عندما يفشل تشغيل أحدها.
+Negligible. With it disabled, those offers stop.	لا يُذكر. عند تعطيله تتوقف تلك العروض.
+Keep it if you play older games.	أبقه إن كنت تلعب ألعابًا قديمة.
+Supports Windows preview builds.	يدعم إصدارات Windows التجريبية.
+Negligible. It does not run on normal Windows versions.	لا يُذكر. لا يعمل على إصدارات Windows العادية.
+Never disable it on a preview build: new builds may stop arriving.	لا تعطّله أبدًا على إصدار تجريبي: قد تتوقف الإصدارات الجديدة عن الوصول.
+Distributed Link Tracking	تتبع الارتباطات الموزعة
+Keeps shortcuts working when files move between NTFS drives or PCs on a network.	يبقي الاختصارات تعمل عند نقل الملفات بين أقراص NTFS أو أجهزة الشبكة.
+Negligible. With it disabled, some shortcuts break when you move their file.	لا يُذكر. عند تعطيله تتعطل بعض الاختصارات عند نقل ملفها.
+Disable if you do not move files between drives or PCs.	عطّله إن كنت لا تنقل الملفات بين الأقراص أو الأجهزة.
+Device management push messages	رسائل إدارة الأجهزة
+Receives messages for PCs managed by a company or school.	يستقبل رسائل للأجهزة التي تديرها شركة أو مدرسة.
+Negligible. It is normally stopped.	لا يُذكر. يكون متوقفًا عادة.
+Keep it on a work or school PC.	أبقه على جهاز عمل أو دراسة.
+Avoids occasional background CPU and disk bursts.	يتجنب اندفاعات عرضية للمعالج والقرص في الخلفية.
+Microsoft Compatibility Appraiser	مقيّم توافق Microsoft
+Compatibility Appraiser	مقيّم التوافق
+Scans installed programs for upgrade compatibility. Can use a full core for minutes. Windows uses it to decide feature-update eligibility.	يفحص توافق البرامج المثبتة مع الترقيات. قد يستخدم نواة كاملة لدقائق. يستخدمه Windows لتحديد أهلية تحديثات الميزات.
+Customer Experience consolidator	مجمّع تجربة العملاء
+Collects and sends usage data if you opted in.	يجمع بيانات الاستخدام ويرسلها إن اشتركت.
+USB usage statistics	إحصاءات استخدام USB
+Collects USB statistics if you opted in.	يجمع إحصاءات USB إن اشتركت.
+Offline maps updates	تحديثات الخرائط دون اتصال
+Downloads updates for offline maps.	ينزّل تحديثات للخرائط دون اتصال.
+Feedback prompts	طلبات الملاحظات
+Schedules Windows feedback questions.	يجدول أسئلة ملاحظات Windows.
+Disk check statistics	إحصاءات فحص القرص
+Uploads disk check statistics if you opted in to the improvement program. Disk checks still work without it.	يرفع إحصاءات فحص القرص إن اشتركت في برنامج التحسين. يستمر فحص الأقراص بدونه.
+Disk information reports	تقارير معلومات القرص
+Sends general disk and system information if you opted in to the improvement program. Warnings about a failing drive come from a different task.	يرسل معلومات عامة عن القرص والنظام إن اشتركت في برنامج التحسين. تأتي تحذيرات القرص المعطوب من مهمة أخرى.
+Work Folders client	عميل Work Folders
+Syncs files with a company Work Folders server.	يزامن الملفات مع خادم Work Folders لدى الشركة.
+Frees a little disk space.	يحرر مساحة صغيرة على القرص.
+Internet Printing client	عميل الطباعة عبر الإنترنت
+Prints to web (IPP) printers. Some modern network printers use IPP.	يطبع على طابعات الويب (IPP). تستخدم بعض الطابعات الشبكية الحديثة IPP.
+SMB 1.0 file sharing	مشاركة الملفات SMB 1.0
+Obsolete, insecure file sharing protocol. Needed only by very old NAS devices.	بروتوكول مشاركة ملفات قديم وغير آمن. لا تحتاجه إلا أجهزة NAS قديمة جدًا.
+Security improvement when removed.	تحسين أمني عند إزالته.
+Windows Media Player Legacy	Windows Media Player القديم
+The classic media player. Some older games use its components to play videos.	مشغل الوسائط الكلاسيكي. تستخدم بعض الألعاب القديمة مكوناته لتشغيل الفيديو.
+Virtual Machine Platform	نظام الأجهزة الافتراضية
+Lets Windows run virtual machines for WSL 2, Docker, Android emulators and similar apps.	يتيح لـ Windows تشغيل أجهزة افتراضية لـ WSL 2 وDocker ومحاكيات Android وتطبيقات مشابهة.
+Microsoft lists it as a feature that can lower game performance. The gain varies by PC and is often small.	تدرجه Microsoft كميزة قد تخفض أداء الألعاب. يختلف المكسب حسب الجهاز وغالبًا ما يكون بسيطًا.
+Remove it only if you use none of those apps. It is separate from Memory Integrity, which APEX never turns off.	أزله فقط إن كنت لا تستخدم أيًا من تلك التطبيقات. وهو منفصل عن تكامل الذاكرة الذي لا يوقفه APEX أبدًا.
+Fax and Scan	الفاكس والمسح الضوئي
+The built-in fax and document scanner app.	تطبيق الفاكس ومسح المستندات المدمج.
+Dashboard	لوحة المعلومات
+Home	الرئيسية
+Quick	سريع
+CPU	المعالج
+GPU	الرسومات
+RAM	الذاكرة
+Hardware	العتاد
+Memory	الذاكرة
+Storage	التخزين
+Network	الشبكة
+Performance	الأداء
+Gaming	الألعاب
+Processes	العمليات
+Benchmarks	قياس الأداء
+Bench	القياس
+Tweaks	التعديلات
+Debloater	إزالة التطبيقات
+Debloat	الإزالة
+Profiles	الملفات
+Manage	الإدارة
+Backup	النسخ
+Settings	الإعدادات
+Administrator	المسؤول
+Good	جيد
+Restore	استعادة
+Maximize	تكبير
+Minimize	تصغير
+Close	إغلاق
+Apply	تطبيق
+Undo	تراجع
+Details	التفاصيل
+Custom	مخصص
+Recommended	الموصى به
+Risk	المخاطرة
+Low risk	مخاطرة منخفضة
+Medium risk	مخاطرة متوسطة
+High risk	مخاطرة عالية
+Low	منخفض
+Medium	متوسط
+High	عالٍ
+Restart	إعادة التشغيل
+Evidence	الدليل
+Changes	التغييرات
+Documentation	التوثيق
+Cancelled.	تم الإلغاء.
+Cancel	إلغاء
+Cores	الأنوية
+Temperature	الحرارة
+Power	الطاقة
+Fan	المروحة
+Fans	المراوح
+(active)	(فعالة)
+Use	استخدام
+Delete	حذف
+On	مفعّل
+On.	مفعّل.
+Off	متوقف
+Off.	متوقف.
+Stop	إيقاف
+Testing...	جارٍ الاختبار...
+Passed	نجح
+Stopped	توقف
+Stopped.	توقف.
+Start	بدء
+Undervolting	خفض الجهد
+Open	فتح
+Load	الحمل
+App	التطبيق
+Name	الاسم
+Modules	القطع
+Slots	الفتحات
+Timings	التوقيتات
+Standby	الاستعداد
+Drives	الأقراص
+Healthy	سليم
+Unhealthy	غير سليم
+Benchmark	قياس
+File	الملف
+Changed	تاريخ التغيير
+When	الوقت
+Safe	آمن
+Advanced	متقدم
+Aggressive	شامل
+Show	عرض
+More	المزيد
+None.	لا شيء.
+None	لا شيء
+Remove	إزالة
+Export	تصدير
+Setting	الإعداد
+State	الحالة
+Active	فعال
+Undone	تم التراجع
+Interrupted	انقطع
+Red	أحمر
+Blue	أزرق
+Cyan	سماوي
+Green	أخضر
+Orange	برتقالي
+Violet	بنفسجي
+Left	يمين
+Right	يسار
+Background	الخلفية
+Appearance	المظهر
+Theme	السمة
+Safety	الأمان
+Files	الملفات
+Version	الإصدار
+Licences	التراخيص
+Download	التنزيل
+Upload	الرفع
+Processor	المعالج
+Graphics	الرسومات
+Mainboard	اللوحة الأم
+Problem	المشكلة
+Optional	اختياري
+Result	النتيجة
+Done	تم
+Reading...	جارٍ القراءة...
+Server	الخادم
+Starting	جارٍ البدء
+Idle	الخمول
+Downloading	جارٍ التنزيل
+Uploading	جارٍ الرفع
+Route	المسار
+Current	الحالي
+Reset	إعادة ضبط
+Working...	جارٍ العمل...
+Games	الألعاب
+Continue	متابعة
+Save	حفظ
+Edit	تعديل
+Threads	المسارات
+Normal	عادي
+Run	تشغيل
+History	السجل
+Improved	تحسّن
+Worse	أسوأ
+Inconclusive	غير حاسم
+Before	قبل
+After	بعد
+Average	المتوسط
+Stutters	التقطعات
+Limit	الحد
+Cockpit	قمرة القيادة
+Reactor	المفاعل
+Terminal	الطرفية
+Daylight	ضوء النهار
+Titanium	تيتانيوم
+Aurora	الشفق
+Console	جهاز الألعاب
+Blueprint	المخطط الهندسي
+Single-core	نواة واحدة
+Jitter	التذبذب
+Services	الخدمات
+Privacy	الخصوصية
+Any	أي جهاز
+Balanced	متوازن
+Silent	صامت
+Security	الأمان
+Warning	تحذير
+Startup	بدء التشغيل
+Conflicts	التعارضات
+Summary	الملخص
+Real-time	الوقت الحقيقي
+Unknown	غير معروف
+Other	أخرى
+Virtual	افتراضي
+Adaptive	تكيفي
+Quality	جودة
+Automatic	تلقائي
+Unlimited	بلا حد
+Thermal	حراري
+Canada	كندا
+Brazil	البرازيل
+Ireland	أيرلندا
+London	لندن
+Paris	باريس
+Frankfurt	فرانكفورت
+Stockholm	ستوكهولم
+Milan	ميلانو
+Bahrain	البحرين
+UAE	الإمارات
+Mumbai	مومباي
+Singapore	سنغافورة
+Sydney	سيدني
+Tokyo	طوكيو
+Seoul	سيول
+Promotional	دعائي
+Privacy-related	متعلق بالخصوصية
+Weather	الطقس
+Tips	تلميحات
+People	الأشخاص
+Camera	الكاميرا
+Clock	الساعة
+Allowed	مسموح
+Blocked	محظور
+Programs	البرامج
+Widgets	الأدوات
+Included	مضمّنة
+Excluded	مستبعدة
+Hibernation	الإسبات
+Disabled	معطل
+Never	أبدًا
+Available	متاح
+Cosmetic.	شكلي فقط.
+Enabled	مفعّل
+Restricted	مقيد
+Timestamps	الطوابع الزمنية
+Manual	يدوي
+Negligible.	لا يُذكر.
+Installed	مثبت
+Removed	مُزال
+lost	مفقود
+no	لا
+yes	نعم
+Language	اللغة
+Same as Windows	لغة Windows نفسها
+English	English
+Changes the whole app at once. Names of files, programs and hardware stay as they are.	يغير التطبيق كله فورًا. تبقى أسماء الملفات والبرامج والعتاد كما هي.
+APEX profile	ملف APEX
+for example updater.exe	مثلاً updater.exe
+Efficiency	الكفاءة
+Power saver	توفير الطاقة
+Ultimate Performance	الأداء الفائق
+Documented	موثق
+Settings app	تطبيق الإعدادات
+, {0} Mbit/s	، {0} Mbit/s
+{0} to {1}	{0} إلى {1}
+{0} accent	لون التمييز {0}
+{0} theme	سمة {0}
+{0} {1} optimized{2}.	عدد الألعاب المحسّنة: {0}{2}.
+{0} priority	الأولوية: {0}
+before {0}	قبل {0}
+after {0}={1}	بعد {0}={1}
+{0} enabled	المفعّل: {0}
+{0} processes	عدد العمليات: {0}
+{0} started	بدأت {0}
+error {0}	الخطأ {0}
+{0} will start with Windows.	سيبدأ {0} مع Windows.
+{0} will not start with Windows.	لن يبدأ {0} مع Windows.
+apps	تطبيقات
+app	تطبيق
+game	لعبة
+games	ألعاب
+setting	إعداد
+settings	إعدادات
+Basic Display	العرض الأساسي
+Smart Access Memory (Resizable BAR)	ميزة Smart Access Memory (Resizable BAR)
+Solitaire Collection	مجموعة Solitaire
+GPU Core	نواة بطاقة الرسومات
+GPU Package	بطاقة الرسومات كاملة
+GPU Memory	ذاكرة بطاقة الرسومات
+GPU Board	لوحة بطاقة الرسومات
+GPU Power	طاقة بطاقة الرسومات
+GPU Fan	مروحة بطاقة الرسومات
+G iterations/s	مليار دورة/ث
+CPU {0}	المعالج {0}
+GPU: {0}	بطاقة الرسومات: {0}
+Bus {0}	الناقل {0}
+Fax	الفاكس
+{0} of {1}	{0} من {1}
+{0} from {1}	{0} من {1}
+memory {0} MHz	الذاكرة {0} MHz
+not connected	غير متصل
+Rx & Tx Enabled	مفعّل للاستقبال والإرسال
+Commit	الملتزَم به
+{0} files	عدد الملفات: {0}
+on	مفعّل
+off	متوقف

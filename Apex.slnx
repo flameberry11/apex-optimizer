@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Apex.App/Apex.App.csproj" />
+    <Project Path="src/Apex.Broker/Apex.Broker.csproj" />
+    <Project Path="src/Apex.Core/Apex.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Apex.Tests/Apex.Tests.csproj" />
+  </Folder>
+</Solution>

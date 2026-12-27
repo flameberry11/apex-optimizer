@@ -1,0 +1,9 @@
+bin/
+obj/
+dist/
+.vs/
+*.user
+TestResults/
+*.log
+*.db
+docs/PACK-REVIEW.md

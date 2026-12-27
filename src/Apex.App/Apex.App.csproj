@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Apex</AssemblyName>
+    <RootNamespace>Apex.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\..\assets\apex.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="..\..\assets\apex.ico;..\..\assets\logo.png;..\..\assets\mark.png" Link="Assets\%(Filename)%(Extension)" />
+    <ProjectReference Include="..\Apex.Core\Apex.Core.csproj" />
+  </ItemGroup>
+</Project>
